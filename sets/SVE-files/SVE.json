@@ -145,14 +145,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "6",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "RC02 Cloned Messenger",
@@ -460,14 +460,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "21",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CW14 Blessed Thoughts",
@@ -523,14 +523,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "24",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CW17 Message of Condolences",
@@ -544,14 +544,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "25",
             "rotated": false,
-            "notes": "!messageslot\n!token Corpse conjuration<conjure>"
+            "notes": "!messageslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CW18 Message of Alliance",
@@ -733,14 +733,14 @@
             "flavor_text": "[i][/i]",
             "pt": "3/2",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "34",
             "rotated": false,
-            "notes": "!mediumcreatureslot\n!token Corpse conjuration<conjure>"
+            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UW04 Monastic Visionary",
@@ -754,14 +754,14 @@
             "flavor_text": "[i][/i]",
             "pt": "2/3",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "35",
             "rotated": false,
-            "notes": "!mediumcreatureslot\n!token Corpse conjuration<conjure>"
+            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UW05 Anima of the Living",
@@ -1027,14 +1027,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "48",
             "rotated": false,
-            "notes": "!messageslot\n!token Corpse conjuration<conjure>"
+            "notes": "!messageslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CU01 Keen-Eyed Guardian",
@@ -1069,14 +1069,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "50",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UW20 Shining Sabotage",
@@ -1090,14 +1090,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "51",
             "rotated": false,
-            "notes": "!oddityslot\n!token Corpse conjuration<conjure>"
+            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CU03 Recursive Arcanist",
@@ -1237,14 +1237,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "58",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CU08 Young Drake",
@@ -1405,14 +1405,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "66",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CU16 Discoverous Insight",
@@ -1867,14 +1867,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "88",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UU13 Icy Logic Rite",
@@ -2308,14 +2308,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "109",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CB14 Cursed Thoughts",
@@ -2371,14 +2371,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "112",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CB17 Message of Mockery",
@@ -2455,14 +2455,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "116",
             "rotated": false,
-            "notes": "!oddityslot\n!token Corpse conjuration<conjure>"
+            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CB21 Relentless Ravens",
@@ -2518,14 +2518,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "119",
             "rotated": false,
-            "notes": "!oddityslot\n!token Corpse conjuration<conjure>"
+            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UB01 Unsolved Pactling",
@@ -2770,14 +2770,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "131",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UB13 Fleshblight Wind",
@@ -2791,14 +2791,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "132",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UB14 Cruel Soul",
@@ -2833,14 +2833,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "134",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UB16 Mound of Eyeballs",
@@ -2938,14 +2938,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "139",
             "rotated": false,
-            "notes": "!oddityslot\n!token Corpse conjuration<conjure>"
+            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CR01 Keen-Eyed Thief",
@@ -3274,14 +3274,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "155",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CR17 Message of Emotion",
@@ -3505,14 +3505,14 @@
             "flavor_text": "[i][/i]",
             "pt": "3/2",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "166",
             "rotated": false,
-            "notes": "!mediumcreatureslot\n!token Corpse conjuration<conjure>"
+            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UR04 Exploring Visionary",
@@ -3694,14 +3694,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "175",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UR13 Fiery Instict Rite",
@@ -3757,14 +3757,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "178",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UR16 Impulsive Looting",
@@ -3946,14 +3946,14 @@
             "flavor_text": "[i][/i]",
             "pt": "4/2",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "187",
             "rotated": false,
-            "notes": "!mediumcreatureslot\n!token Corpse conjuration<conjure>"
+            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CG05 Spreader of Strength",
@@ -4177,14 +4177,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "198",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "CG16 Rooted Disruption",
@@ -4639,14 +4639,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "220",
             "rotated": false,
-            "notes": "!interactionslot\n!token Corpse conjuration<conjure>"
+            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UG14 Mighty Soul",
@@ -4681,14 +4681,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "222",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UG16 Tertiary Synopsis",
@@ -4744,14 +4744,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "225",
             "rotated": false,
-            "notes": "!messageslot\n!token Corpse conjuration<conjure>"
+            "notes": "!messageslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UG19 Clay Deadshaping",
@@ -4765,14 +4765,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "226",
             "rotated": false,
-            "notes": "!oddityslot\n!token Corpse conjuration<conjure>"
+            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "UG20 Earthen Inversion",
@@ -5899,14 +5899,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "280",
             "rotated": false,
-            "notes": "!utilitylandslot\n!token Corpse conjuration<conjure>"
+            "notes": "!utilitylandslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "Plains",
@@ -6166,7 +6166,7 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 Sacrifice a permanent.\nII \u2014 Conjure a Corpse conjuration into your hand. [i](It's a {0} 1/0 creature with \u201cIf this creature dies or this card leaves your graveyard, add {C}.\u201d)[/i]\nIII \u2014 Exile this Saga, then return it to the battlefield tapped and transformed.",
-            "shape": "token",
+            "shape": "transform double faced",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
@@ -6185,7 +6185,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!oddityslot\n!token Corpse conjuration<conjure>\n!token Corpse conjuration<conjure>"
+            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "MR01 Aeon's Fourth Trial",
@@ -6625,14 +6625,14 @@
             "flavor_text": "[i][/i]",
             "pt": "5/4",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "318",
             "rotated": false,
-            "notes": "!elderslot\n!token Corpse conjuration<conjure>"
+            "notes": "!elderslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "RB04 Recursive Ager",
@@ -6730,14 +6730,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "323",
             "rotated": false,
-            "notes": "!valueslot\n!token Corpse conjuration<conjure>"
+            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "RB06 Essential Eyestone",
@@ -6793,14 +6793,14 @@
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
-            "shape": "token",
+            "shape": "normal",
             "set": "SVE",
             "loyalty": "",
             "artist": "",
             "alias": "",
             "position": "326",
             "rotated": false,
-            "notes": "!messageslot\n!token Corpse conjuration<conjure>"
+            "notes": "!messageslot\n!tokens Corpse conjuration<conjure>"
         },
         {
             "card_name": "RU07 Letter of Cyclicality",
@@ -7130,5 +7130,5 @@
             "notes": "!oddityslot"
         }
     ],
-    "version": 13
+    "version": 14
 }
