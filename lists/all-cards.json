@@ -22056,7 +22056,7 @@
             "alias": "",
             "position": "6",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -22401,7 +22401,7 @@
             "alias": "",
             "position": "21",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -22470,7 +22470,7 @@
             "alias": "",
             "position": "24",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -22493,7 +22493,7 @@
             "alias": "",
             "position": "25",
             "rotated": false,
-            "notes": "!messageslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!messageslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -22700,7 +22700,7 @@
             "alias": "",
             "position": "34",
             "rotated": false,
-            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -22723,7 +22723,7 @@
             "alias": "",
             "position": "35",
             "rotated": false,
-            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -23022,7 +23022,7 @@
             "alias": "",
             "position": "48",
             "rotated": false,
-            "notes": "!messageslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!messageslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -23068,7 +23068,7 @@
             "alias": "",
             "position": "50",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -23091,7 +23091,7 @@
             "alias": "",
             "position": "51",
             "rotated": false,
-            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!oddityslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -23252,7 +23252,7 @@
             "alias": "",
             "position": "58",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -23436,7 +23436,7 @@
             "alias": "",
             "position": "66",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -23942,7 +23942,7 @@
             "alias": "",
             "position": "88",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -24425,7 +24425,7 @@
             "alias": "",
             "position": "109",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -24494,7 +24494,7 @@
             "alias": "",
             "position": "112",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -24586,7 +24586,7 @@
             "alias": "",
             "position": "116",
             "rotated": false,
-            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!oddityslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -24655,7 +24655,7 @@
             "alias": "",
             "position": "119",
             "rotated": false,
-            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!oddityslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -24931,7 +24931,7 @@
             "alias": "",
             "position": "131",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -24954,7 +24954,7 @@
             "alias": "",
             "position": "132",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -25000,7 +25000,7 @@
             "alias": "",
             "position": "134",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -25115,7 +25115,7 @@
             "alias": "",
             "position": "139",
             "rotated": false,
-            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!oddityslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -25483,7 +25483,7 @@
             "alias": "",
             "position": "155",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -25736,7 +25736,7 @@
             "alias": "",
             "position": "166",
             "rotated": false,
-            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -25943,7 +25943,7 @@
             "alias": "",
             "position": "175",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -26012,7 +26012,7 @@
             "alias": "",
             "position": "178",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -26219,7 +26219,7 @@
             "alias": "",
             "position": "187",
             "rotated": false,
-            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!mediumcreatureslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -26472,7 +26472,7 @@
             "alias": "",
             "position": "198",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -26978,7 +26978,7 @@
             "alias": "",
             "position": "220",
             "rotated": false,
-            "notes": "!interactionslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!interactionslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -27024,7 +27024,7 @@
             "alias": "",
             "position": "222",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -27093,7 +27093,7 @@
             "alias": "",
             "position": "225",
             "rotated": false,
-            "notes": "!messageslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!messageslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -27116,7 +27116,7 @@
             "alias": "",
             "position": "226",
             "rotated": false,
-            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!oddityslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -28358,7 +28358,7 @@
             "alias": "",
             "position": "280",
             "rotated": false,
-            "notes": "!utilitylandslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!utilitylandslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -28659,7 +28659,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!oddityslot\n!tokens Corpse conjuration<conjure>\n!tokens Corpse conjuration<conjure>",
+            "notes": "!oddityslot\n!tokens Corpse conjuration SVE<conjure>\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -29144,7 +29144,7 @@
             "alias": "",
             "position": "318",
             "rotated": false,
-            "notes": "!elderslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!elderslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -29259,7 +29259,7 @@
             "alias": "",
             "position": "323",
             "rotated": false,
-            "notes": "!valueslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!valueslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },
@@ -29328,7 +29328,7 @@
             "alias": "",
             "position": "326",
             "rotated": false,
-            "notes": "!messageslot\n!tokens Corpse conjuration<conjure>",
+            "notes": "!messageslot\n!tokens Corpse conjuration SVE<conjure>",
             "image_type": "png",
             "v_mana": ""
         },

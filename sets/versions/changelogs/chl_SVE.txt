@@ -1,4 +1,80 @@
-﻿VERSION 14 CHANGELOG
+﻿VERSION 15 CHANGELOG
+====================
+
+
+
+RC01 Mana to Flesh
+
+CW13 Fleshify
+
+CW16 Death Toll
+
+CW17 Message of Condolences
+
+UW03 Murderous Balancer
+
+UW04 Monastic Visionary
+
+UW18 Message of Sworn War
+
+UW11 Death Tithe
+
+UW20 Shining Sabotage
+
+UW13 Banishing Decay
+
+CU15 Death Choice
+
+UU12 Rotting Arcana
+
+CB13 Reaping Murder
+
+CB16 Read the Corpse
+
+CB20 Sighted Burial
+
+RB08 Leycore of Remains
+
+UB12 Fleshseize
+
+UB13 Fleshblight Wind
+
+UB15 Death Dispute
+
+UB20 Subtle Suffering
+
+CR16 Quickstart Graverobbing
+
+UR03 Flesh Feeder
+
+UR12 Corpse Cannonade
+
+UR15 Serial Graverobbing
+
+CG04 Goring Corpseater
+
+CG15 Wilden Brutality
+
+UG13 Duel to Death
+
+UG15 Graveyard Scouting
+
+UG18 Message of Undead Might
+
+UG19 Clay Deadshaping
+
+UL16 Hall of the Dead
+
+MB01 Aeon's Third Trial
+
+RG05 Grizzled Fleshtiller
+
+RR06 Fleshifying Wildfire
+
+RW07 Letter of Solidarity
+
+
+VERSION 14 CHANGELOG
 ====================
 
 

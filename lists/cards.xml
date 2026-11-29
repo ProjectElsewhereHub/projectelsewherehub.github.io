@@ -17870,7 +17870,7 @@ Surveil 1.</text>
 				<cmc>2</cmc>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>RC02 Cloned Messenger</name>
@@ -18136,7 +18136,7 @@ Corpse conjuration into their hand. (It&apos;s a {0} 1/0 creature with &quot;If 
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CW14 Blessed Thoughts</name>
@@ -18186,7 +18186,7 @@ Add {W}.</text>
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CW17 Message of Condolences</name>
@@ -18205,7 +18205,7 @@ Conjure a Corpse conjuration into your graveyard. (It&apos;s a {0} 1/0 creature 
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CW18 Message of Alliance</name>
@@ -18363,7 +18363,7 @@ As long as this card is in your elsewhere and each creature card in your startin
 				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UW04 Monastic Visionary</name>
@@ -18382,7 +18382,7 @@ Whenever you cast an instant or sorcery spell, you may pay {W} or {V}. If you do
 				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UW05 Anima of the Living</name>
@@ -18613,7 +18613,7 @@ Conjure two Corpse conjurations onto the battlefield. Put a +1/+1 counter on eac
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CU01 Keen-Eyed Guardian</name>
@@ -18649,7 +18649,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UW20 Shining Sabotage</name>
@@ -18667,7 +18667,7 @@ Grandeur — {W}, Discard another card named Shining Sabotage: Counter target sp
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CU03 Recursive Arcanist</name>
@@ -18790,7 +18790,7 @@ Basic landcycling {2U}</text>
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CU08 Young Drake</name>
@@ -18926,7 +18926,7 @@ Add {U}.</text>
 				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CU16 Discoverous Insight</name>
@@ -19315,7 +19315,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UU13 Icy Logic Rite</name>
@@ -19682,7 +19682,7 @@ Menace</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CB14 Cursed Thoughts</name>
@@ -19732,7 +19732,7 @@ Add {B}.</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CB17 Message of Mockery</name>
@@ -19801,7 +19801,7 @@ Each opponent with three or more cards in hand discards a card.</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CB21 Relentless Ravens</name>
@@ -19857,7 +19857,7 @@ As long as this card is in your elsewhere, and each creature card in your starti
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UB01 Unsolved Pactling</name>
@@ -20069,7 +20069,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UB13 Fleshblight Wind</name>
@@ -20086,7 +20086,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UB14 Cruel Soul</name>
@@ -20122,7 +20122,7 @@ Draw two cards. Conjure a Corpse conjuration into your hand. (It&apos;s a {0} 1/
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UB16 Mound of Eyeballs</name>
@@ -20210,7 +20210,7 @@ Grandeur — {B}, Discard another card named Subtle Suffering: Conjure a Corpse 
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CR01 Keen-Eyed Thief</name>
@@ -20490,7 +20490,7 @@ Draw two cards. If the discarded card was a land, you lose 2 life.</text>
 				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CR17 Message of Emotion</name>
@@ -20685,7 +20685,7 @@ As long as this card is in your elsewhere and each nonpermanent card in your sta
 				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UR04 Exploring Visionary</name>
@@ -20849,7 +20849,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UR13 Fiery Instict Rite</name>
@@ -20900,7 +20900,7 @@ Invest {1} ({1}: Attach to target non-aura non-investiture permanent you control
 				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UR16 Impulsive Looting</name>
@@ -21060,7 +21060,7 @@ When this creature enters, conjure a Corpse conjuration into your hand. (It&apos
 				<pt>4/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CG05 Spreader of Strength</name>
@@ -21248,7 +21248,7 @@ Add {G}.</text>
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>CG16 Rooted Disruption</name>
@@ -21638,7 +21638,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UG14 Mighty Soul</name>
@@ -21673,7 +21673,7 @@ Invest {1} ({1}: Attach to target non-aura non-investiture permanent you control
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UG16 Tertiary Synopsis</name>
@@ -21727,7 +21727,7 @@ Conjure a Corpse conjuration onto the battlefield. Put three +1/+1 counters on t
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UG19 Clay Deadshaping</name>
@@ -21745,7 +21745,7 @@ Conjure a Corpse conjuration onto the battlefield. Put three +1/+1 counters on t
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>UG20 Earthen Inversion</name>
@@ -22615,7 +22615,7 @@ This land enters tapped. When it enters, you get {V} (a vision counter). Then yo
 				<cmc>0</cmc>
 			</prop>
 			<tablerow>0</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>Plains</name>
@@ -22870,8 +22870,8 @@ III — Exile this Saga, then return it to the battlefield tapped and transforme
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
-			<related persistent="">Corpse conjuration</related>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
+			<related persistent="">Corpse conjuration SVE</related>
 			<related attach="transform">Solvatim-03, The Purging Graveyard</related>
 		</card>
 		<card>
@@ -22892,8 +22892,8 @@ III — Exile this Saga, then return it to the battlefield tapped and transforme
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>0</tablerow>
-			<related persistent="">Corpse conjuration</related>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
+			<related persistent="">Corpse conjuration SVE</related>
 			<related attach="transform">MB01 Aeon&apos;s Third Trial</related>
 		</card>
 		<card>
@@ -23336,7 +23336,7 @@ Whenever this creature deals excess damage, conjure that many Corpse conjuration
 				<pt>5/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>RB04 Recursive Ager</name>
@@ -23423,7 +23423,7 @@ Discard four cards: Draw three cards.</text>
 				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>RB06 Essential Eyestone</name>
@@ -23475,7 +23475,7 @@ Cards, permanents, and spells you own have lifelink.</text>
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
-			<related persistent="">Corpse conjuration</related>
+			<related persistent="">Corpse conjuration SVE</related>
 		</card>
 		<card>
 			<name>RU07 Letter of Cyclicality</name>
