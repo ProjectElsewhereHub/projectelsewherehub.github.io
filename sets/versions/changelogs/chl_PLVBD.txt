@@ -1,4 +1,47 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+
+
+UM02 Legend of the Lunarkin
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a creature.
+---
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a creature.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a creature.
+---
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a creature.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+RM02 Veptet, High Mystic
+rules_text: Moonflow 3 [i](You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)[/i]
+During your turns, cards in your graveyard have moonflow 3. [i](You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+During your turns, cards in your graveyard have moonflow.
+
+CR01 Boastful Bartender
+type: Creature — Human Peasant => Creature — Human Merchant
+
+CG01 Passionate Taleteller
+type: Creature — Human Peasant => Creature — Human Bard
+
+CW02 Voidtouched Townsfolk
+type: Creature — Human Horror Peasant => Creature — Human Horror Laborer
+
+CU02 Voidtouched Messenger
+type: Creature — Human Horror Peasant => Creature — Human Horror Scout
+
+
+VERSION 2 CHANGELOG
 ====================
 
 

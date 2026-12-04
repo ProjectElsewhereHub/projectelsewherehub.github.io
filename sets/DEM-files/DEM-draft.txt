@@ -454,7 +454,7 @@
 			"name": "CC11 Foreign Peasant",
 			"rarity": "common",
 			"mana_cost": "{1}",
-			"type": "Creature — Human Peasant",
+			"type": "Creature — Human Laborer",
 			"collector_number": "11",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/DEM-files/img/45.png"
@@ -1894,7 +1894,7 @@
 			"name": "UG06 Hermetic Shieldcrafter",
 			"rarity": "uncommon",
 			"mana_cost": "{3}{G}",
-			"type": "Creature — Human Laborer",
+			"type": "Creature — Human Tradesperson",
 			"collector_number": "181",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/DEM-files/img/189.png"
@@ -2404,7 +2404,7 @@
 			"name": "RM01 Flag Seamstress",
 			"rarity": "rare",
 			"mana_cost": "{W}{U}",
-			"type": "Creature — Human Laborer",
+			"type": "Creature — Human Tradesperson",
 			"collector_number": "189",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/DEM-files/img/240.png"

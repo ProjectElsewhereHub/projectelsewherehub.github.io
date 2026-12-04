@@ -74,7 +74,7 @@
 			"name": "CW02 Hospitable Triclops",
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
-			"type": "Creature — Giant Peasant",
+			"type": "Creature — Giant Laborer",
 			"collector_number": "11",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/ADD-files/img/7.png"
@@ -114,7 +114,7 @@
 			"name": "CW07 Elder Populace",
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
-			"type": "Creature — Human Peasant",
+			"type": "Creature — Human",
 			"collector_number": "16",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/ADD-files/img/11.png"
@@ -344,7 +344,7 @@
 			"name": "UW08 Wandering Recruiter",
 			"rarity": "uncommon",
 			"mana_cost": "{5}{W}{W}",
-			"type": "Creature — Human Peasant Soldier Wanderer",
+			"type": "Creature — Human Laborer Soldier Wanderer",
 			"collector_number": "41",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/ADD-files/img/34.png"
@@ -1324,7 +1324,7 @@
 			"name": "CG02 Well-Fed Triclops",
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
-			"type": "Creature — Giant Peasant",
+			"type": "Creature — Giant Laborer",
 			"collector_number": "155",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/ADD-files/img/132.png"
@@ -2121,11 +2121,11 @@
 			}
 		},
 		{
-			"name": "1/1 Peasant Token",
+			"name": "1/1 Laborer token",
 			"rarity": "common",
 			"mana_cost": "",
-			"type": "Token Creature — Peasant",
-			"collector_number": "3",
+			"type": "Token Creature — Laborer",
+			"collector_number": "2",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/ADD-files/img/212.png"
 			}
@@ -2195,7 +2195,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Reminder",
-			"collector_number": "2",
+			"collector_number": "3",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/ADD-files/img/219.png"
 			}
@@ -2254,7 +2254,7 @@
 			"name": "CC01 Whimsical Farmer",
 			"rarity": "common",
 			"mana_cost": "{3}",
-			"type": "Creature — Human Peasant",
+			"type": "Creature — Human Laborer",
 			"collector_number": "1",
 			"back": {
 				"name": "",

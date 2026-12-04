@@ -956,7 +956,7 @@
             "card_name": "CC11 Foreign Peasant",
             "color": "",
             "rarity": "common",
-            "type": "Creature \u2014 Human Peasant",
+            "type": "Creature \u2014 Human Laborer",
             "number": 11,
             "color_identity": "C",
             "cost": "{1}",
@@ -3980,7 +3980,7 @@
             "card_name": "UG06 Hermetic Shieldcrafter",
             "color": "G",
             "rarity": "uncommon",
-            "type": "Creature \u2014 Human Laborer",
+            "type": "Creature \u2014 Human Tradesperson",
             "number": 181,
             "color_identity": "G",
             "cost": "{3}{G}",
@@ -5051,7 +5051,7 @@
             "card_name": "RM01 Flag Seamstress",
             "color": "WU",
             "rarity": "rare",
-            "type": "Creature \u2014 Human Laborer",
+            "type": "Creature \u2014 Human Tradesperson",
             "number": 189,
             "color_identity": "WU",
             "cost": "{W}{U}",
@@ -5489,5 +5489,5 @@
             "notes": ""
         }
     ],
-    "version": 20
+    "version": 21
 }

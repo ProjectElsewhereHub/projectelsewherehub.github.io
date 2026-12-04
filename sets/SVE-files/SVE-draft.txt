@@ -4,7 +4,7 @@
 			"name": "CC01 Keen-Eyed Farmer",
 			"rarity": "common",
 			"mana_cost": "{1}",
-			"type": "Creature — Human Peasant",
+			"type": "Creature — Human Laborer",
 			"collector_number": "1",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/SVE-files/img/0.png"
@@ -14,7 +14,7 @@
 			"name": "CC02 Farmhand Recruit",
 			"rarity": "common",
 			"mana_cost": "{3}",
-			"type": "Creature — Human Peasant",
+			"type": "Creature — Human Laborer",
 			"collector_number": "2",
 			"image_uris": {
 				"en": "https://projectelsewherehub.github.io/sets/SVE-files/img/1.png"

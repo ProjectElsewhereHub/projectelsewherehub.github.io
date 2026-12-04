@@ -1,4 +1,19 @@
-﻿VERSION 20 CHANGELOG
+﻿VERSION 21 CHANGELOG
+====================
+
+
+
+CC11 Foreign Peasant
+type: Creature — Human Peasant => Creature — Human Laborer
+
+UG06 Hermetic Shieldcrafter
+type: Creature — Human Laborer => Creature — Human Tradesperson
+
+RM01 Flag Seamstress
+type: Creature — Human Laborer => Creature — Human Tradesperson
+
+
+VERSION 20 CHANGELOG
 ====================
 
 

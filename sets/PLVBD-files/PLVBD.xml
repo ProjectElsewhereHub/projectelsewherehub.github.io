@@ -6,7 +6,7 @@
 				<name>PLVBD</name>
 				<longname>Preludes: The Village Before the Dream</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-25</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -195,7 +195,7 @@ III — You gain 5 life.</text>
 I, II — Draw a card.
 III — Sacrifice a creature.
 ---
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow 2 (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/10.png" num="46">PLVBD</set>
 			<prop>
 				<layout>saga</layout>
@@ -211,8 +211,8 @@ Moonflow 2 (You may play this card from your graveyard as long as 2 or more crea
 		</card>
 		<card>
 			<name>RM02 Veptet, High Mystic</name>
-			<text>Moonflow 3 (You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)
-During your turns, cards in your graveyard have moonflow 3. (You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+			<text>Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+During your turns, cards in your graveyard have moonflow.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/11.png" num="41">PLVBD</set>
 			<prop>
 				<layout>normal</layout>
@@ -721,7 +721,7 @@ When this creature enters, you may embellish {4}. If you do, exile the top two c
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Merchant</type>
 				<maintype>Creature</maintype>
 				<manacost>1R</manacost>
 				<cmc>2</cmc>
@@ -738,7 +738,7 @@ When this creature enters, you may embellish {4}. If you do, exile the top two c
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Bard</type>
 				<maintype>Creature</maintype>
 				<manacost>G</manacost>
 				<cmc>1</cmc>
@@ -901,7 +901,7 @@ When this creature enters, draw a card.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Horror Peasant</type>
+				<type>Creature — Human Horror Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>1C/W</manacost>
 				<cmc>2</cmc>
@@ -918,7 +918,7 @@ When this creature enters, surveil 2.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Horror Peasant</type>
+				<type>Creature — Human Horror Scout</type>
 				<maintype>Creature</maintype>
 				<manacost>C/U</manacost>
 				<cmc>1</cmc>

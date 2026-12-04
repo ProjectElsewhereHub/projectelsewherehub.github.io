@@ -1,4 +1,166 @@
-﻿VERSION 24 CHANGELOG
+﻿VERSION 25 CHANGELOG
+====================
+
+1/1 Laborer token added.
+
+1/1 Peasant Token removed.
+
+RC02 Minion of Lunacy
+rules_text: Moonflow 4 [i](You may play this card from your graveyard as long as 4 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+CW02 Hospitable Triclops
+type: Creature — Giant Peasant => Creature — Giant Laborer
+rules_text: [i]Formidable[/i] — When this creature enters, if creatures you control have total power 8 or greater, create a 1/1 colorless Peasant creature token. => [i]Formidable[/i] — When this creature enters, if creatures you control have total power 8 or greater, create a 1/1 colorless Laborer creature token.
+
+CW07 Elder Populace
+type: Creature — Human Peasant => Creature — Human
+rules_text: When you cast this spell, create a 1/1 colorless Peasant creature token.
+Flashback {1}{W} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => When you cast this spell, create a 1/1 colorless Laborer creature token.
+Flashback {1}{W} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+RW03 Purveyor of Change
+rules_text: Whenever a spell resolves, if it was transformed while it was on the stack, create two 1/1 colorless Peasant creature tokens. => Whenever a spell resolves, if it was transformed while it was on the stack, create two 1/1 colorless Laborer creature tokens.
+
+UW01 Grounded Investigation
+rules_text: Create a Clue token and a tapped 1/1 colorless Peasant creature token. => Create a Clue token and a tapped 1/1 colorless Laborer creature token.
+
+UW05 Blighted Bard
+rules_text: This creature enters with a -1/-1 counter.
+{T}, Remove a -1/-1 counter from a creature you control: Create a 1/1 colorless Peasant creature token. Activate only as a sorcery. => This creature enters with a -1/-1 counter.
+{T}, Remove a -1/-1 counter from a creature you control: Create a 1/1 colorless Laborer creature token. Activate only as a sorcery.
+
+UW08 Wandering Recruiter
+type: Creature — Human Peasant Soldier Wanderer => Creature — Human Laborer Soldier Wanderer
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Lifelink
+When this creature enters, create two 1/1 colorless Peasant creature token. => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Lifelink
+When this creature enters, create two 1/1 colorless Laborer creature tokens.
+
+UW11 Foundational Virtue
+rules_text: Enchant creature
+Enchanted creature has “Whenever this creature deals combat damage to a player, create a 1/1 colorless Peasant creature token.”. This text is in square brackets [i]([])[/i] as long as enchanted creature has foundation. [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i] => Enchant creature
+Enchanted creature has “Whenever this creature deals combat damage to a player, create a 1/1 colorless Laborer creature token.”. This text is in square brackets [i]([])[/i] as long as enchanted creature has foundation. [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+
+UW12 Loyal Wanderings
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Create two 1/1 colorless Peasant creature tokens. => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Create two 1/1 colorless Laborer creature tokens.
+
+CU02 Deranged Lunarkin
+rules_text: {T}, Mill a card or tap an untapped permanent you control: Add {C}.
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => {T}, Mill a card or tap an untapped permanent you control: Add {C}.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+CU12 Moonlit Bauble
+rules_text: {T}: Mill a card.
+Sacrifice this artifact: Draw a card.
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => {T}: Mill a card.
+Sacrifice this artifact: Draw a card.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+MU01 Ketaro, Traitor
+rules_text: Replace “as long as N or more creatures have died this turn” with “as long as N or more creature cards were put into graveyards this turn” in moonflow abilities of cards you own. => Whenever a creature you control enters, you may remove a counter from it.
+
+RU02 Vinki the Reflective
+rules_text: Whenever this creature attacks, create a Clue token.
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => Whenever this creature attacks, create a Clue token.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+UU06 Flowbringer Lunarkin
+rules_text: When this creature enters, return target nonland permanent to its owner's hand.
+Moonflow 3 [i](You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => When this creature enters, return target nonland permanent to its owner's hand.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+UU10 Box of Lunacy
+rules_text: When this artifact enters, draw three cards.
+{5}{U}: Sacrifice this artifact.
+Moonflow 4 [i](You may play this card from your graveyard as long as 4 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => When this artifact enters, draw three cards.
+{5}{U}: Sacrifice this artifact.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+CB07 Lunacy Construct
+rules_text: As an additional cost to cast this spell, exile three cards from your graveyard.
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => As an additional cost to cast this spell, exile three cards from your graveyard.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+CB14 Lunacy Totem
+rules_text: As an additional cost to cast this spell, sacrifice a creature or exile three cards from your graveyard.
+When this artifact enters or leaves the battlefield, each opponent discards a card.
+{T}, Sacrifice a creature or exile three cards from your graveyard: Sacrifice this artifact. Activate only as a sorcery.
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => As an additional cost to cast this spell, sacrifice a creature or exile three cards from your graveyard.
+When this artifact enters or leaves the battlefield, each opponent discards a card.
+{T}, Sacrifice a creature or exile three cards from your graveyard: Sacrifice this artifact. Activate only as a sorcery.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+RB01 Venshi the Absorbative
+rules_text: Lifelink
+Cycling—Pay 2 life [i](Pay 2 life, Discard this card: Draw a card.)[/i]
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => Lifelink
+Cycling—Pay 3 life [i](Pay 3 life, Discard this card: Draw a card.)[/i]
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+RB03 Three-Lie Teller
+rules_text: When this creature enters, if you cast it from your graveyard, add {B}{B}{B}.
+Moonflow 3 [i](You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => When this creature enters, if you cast it from your graveyard, add {B}{B}{B}.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+UB05 Lunarkin Assassin
+rules_text: Flash
+Flying
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => Flash
+Flying
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+CG02 Well-Fed Triclops
+type: Creature — Giant Peasant => Creature — Giant Laborer
+
+UG01 Caretaking Figment
+rules_text: {T}: Add {G}.
+Moonflow 3 [i](You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => {T}: Add {G}.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+CZ02 Soaring Shadow
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Flying
+Moonflow 3 [i](You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Flying
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+RM02 Lord of the Isle
+rules_text: Reflection cards in your graveyard have Moonflow 1. [i](You may play those cards from your graveyard as long as 1 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => Reflection cards in your graveyard have Moonflow. [i](You may play those cards from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+UM02 Lunarkin Kinmage
+rules_text: {U}{B}, {T}, Discard a Reflection card: Draw two cards, then discard a card.
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => {U}{B}, {T}, Discard a Reflection card: Draw two cards, then discard a card.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+RA02 Lunatic Sphere
+rules_text: Each spell that would cost less than two mana to cast costs two mana to cast. [i](Additional mana in the cost may be paid with any type of mana. For example, a spell that would cost {B} to cast costs {1}{B} to cast instead.)[/i]
+Moonflow 2 [i](You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)[/i] => Each spell that would cost less than two mana to cast costs two mana to cast. [i](Additional mana in the cost may be paid with any type of mana. For example, a spell that would cost {B} to cast costs {1}{B} to cast instead.)[/i]
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+ML02 The Lunar Isle
+rules_text: This land enters tapped.
+{T}: Add {U} or {B}.
+Moonflow 1 [i](You may play this card from your graveyard as long as 1 or more creatures have died this turn. It enters with a finality counter on it.)[/i]
+Cycling {2} [i]({2}, Discard this card: Draw a card.)[/i] => This land enters tapped.
+{T}: Add {U} or {B}.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+Cycling {2} [i]({2}, Discard this card: Draw a card.)[/i]
+
+CC01 Whimsical Farmer
+type: Creature — Human Peasant => Creature — Human Laborer
+
+CM02 Hero of Moon
+rules_text: Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+When this creature enters, surveil 2.
+Moonflow 2 => Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+When this creature enters, surveil 2.
+Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+
+VERSION 24 CHANGELOG
 ====================
 
 

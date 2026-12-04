@@ -6,7 +6,7 @@
 				<name>AMP</name>
 				<longname>Amplalo, Realm of the Colossi</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-25</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -2221,7 +2221,7 @@ Whenever an artifact you control enters or leaves the battlefield, you may pay {
 		</card>
 		<card>
 			<name>Edge of the Beyond</name>
-			<text>{1}, Exile a creature card from your graveyard: Create a tapped Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<text>{1}, Exile a creature card from your graveyard: Create a tapped Treasure token. Activate only once each turn and only as a sorcery. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/AMP-files/img/129.png" num="87">AMP</set>
 			<prop>
 				<layout>normal</layout>
@@ -3001,7 +3001,7 @@ Gain control of target permanent.</text>
 		<card>
 			<name>Grim Revelation</name>
 			<text>Whenever you sacrifice a permanent, put a rite counter on this enchantment.
-At the beginning of your upkeep, if there are 13 or more rite counters on this enchantment, you win the game.</text>
+At the beginning of your upkeep, if there are 20 or more rite counters on this enchantment, you win the game.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/AMP-files/img/174.png" num="95">AMP</set>
 			<prop>
 				<layout>normal</layout>
@@ -3679,7 +3679,7 @@ Sacrifice another sea monster or Shark: Target creature gains hexproof until end
 			<name>Eon Swallower</name>
 			<text>This creature doesn&apos;t untap during its controller&apos;s untap step.
 Untap this creature during each other player&apos;s untap step.
-Whenever this creature deals combat damage to a player, that player skips their next turn.</text>
+Whenever this creature deals combat damage to a player, that player skips their next turn. Put two stun counters on this creature.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/AMP-files/img/213.png" num="52">AMP</set>
 			<prop>
 				<layout>normal</layout>
@@ -3820,12 +3820,12 @@ Nonlegendary creatures you control get +1/+1 for each legendary creature you con
 		</card>
 		<card>
 			<name>Total Devotion</name>
-			<text>Elsewhere 6 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Before you shuffle your deck to start the game, you may put Total Devotion from your elsewhere onto the battlefield. If you do, you can&apos;t cast spells with mana value 5 or less this game.
+			<text>Elsewhere 6
+Before you shuffle your deck to start the game, you may put this card from your elsewhere onto the battlefield. If you do, you can&apos;t cast spells with mana value 5 or less this game.
 At the beginning of your upkeep, choose one that hasn&apos;t been chosen —
 • Create two 1/1 white Cleric creature tokens.
 • Create two tapped Treasure tokens.
-• Total Devotion deals 2 damage to any target.
+• This card deals 2 damage to any target.
 • Draw a card.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/AMP-files/img/221.png" num="1">AMP</set>
 			<prop>

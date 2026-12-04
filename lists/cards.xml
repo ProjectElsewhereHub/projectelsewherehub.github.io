@@ -5,37 +5,37 @@
 				<name>AAE</name>
 				<longname>Amplalo at Epoch</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-28</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 			<set>
 				<name>ADD</name>
 				<longname>A Dream of Darkness</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-28</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 			<set>
 				<name>AMP</name>
 				<longname>Amplalo, Realm of the Colossi</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-28</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 			<set>
 				<name>DEM</name>
 				<longname>Deus Ex Memoriam</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-28</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 			<set>
 				<name>PLVBD</name>
 				<longname>Preludes: The Village Before the Dream</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-28</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 			<set>
 				<name>SVE</name>
 				<longname>Solvatim Envisioned</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-28</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -1135,10 +1135,9 @@ When Ur-Colossus enters, if it wasn&apos;t cast or no mana was spent to cast it,
 		</card>
 		<card>
 			<name>Realmpoint, Arisen Temple</name>
-			<text>Elsewhere 4 (This card can start in your elsewhere. Your elsewhere&apos;s starting value can&apos;t exceed 10.)
+			<text>Elsewhere 4
 Your starting elsewhere can only have one card named Realmpoint, Arisen Temple.
 Ritual — three other cards with mana value 6 or greater. (You may cast this card from your elsewhere as long as you&apos;ve played three other cards with mana value 6 or greater this game.)
-Vigilance
 At the beginning of your first upkeep, if this card is in your elsewhere and your starting deck contains at least twenty cards more than the minimum deck size, you gain 10 life.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/AAE-files/img/62.png" num="59">AAE</set>
 			<prop>
@@ -1217,7 +1216,7 @@ When this creature dies, if it had seven -1/-1 counters on it, draw seven cards.
 		</card>
 		<card>
 			<name>RC02 Minion of Lunacy</name>
-			<text>Moonflow 4 (You may play this card from your graveyard as long as 4 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+			<text>Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/4.png" num="7">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1262,12 +1261,12 @@ Draw a card, then surveil 2.</text>
 		</card>
 		<card>
 			<name>CW02 Hospitable Triclops</name>
-			<text>Formidable — When this creature enters, if creatures you control have total power 8 or greater, create a 1/1 colorless Peasant creature token.</text>
+			<text>Formidable — When this creature enters, if creatures you control have total power 8 or greater, create a 1/1 colorless Laborer creature token.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/7.png" num="11">ADD</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Giant Peasant</type>
+				<type>Creature — Giant Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>1W</manacost>
 				<cmc>2</cmc>
@@ -1276,6 +1275,7 @@ Draw a card, then surveil 2.</text>
 				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related>1/1 Laborer token</related>
 		</card>
 		<card>
 			<name>CW03 Silly Mockingbird</name>
@@ -1333,13 +1333,13 @@ This creature gets +2/+0 as long as you&apos;re whimsical. (You&apos;re whimsica
 		</card>
 		<card>
 			<name>CW07 Elder Populace</name>
-			<text>When you cast this spell, create a 1/1 colorless Peasant creature token.
+			<text>When you cast this spell, create a 1/1 colorless Laborer creature token.
 Flashback {1}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/11.png" num="16">ADD</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human</type>
 				<maintype>Creature</maintype>
 				<manacost>2W</manacost>
 				<cmc>3</cmc>
@@ -1348,6 +1348,7 @@ Flashback {1}{W} (You may cast this card from your graveyard for its flashback c
 				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related>1/1 Laborer token</related>
 		</card>
 		<card>
 			<name>CW08 Meandering Minstrel</name>
@@ -1545,7 +1546,7 @@ Whenever you attack with one or more creatures, remove that many -1/-1 counters 
 		</card>
 		<card>
 			<name>RW03 Purveyor of Change</name>
-			<text>Whenever a spell resolves, if it was transformed while it was on the stack, create two 1/1 colorless Peasant creature tokens.</text>
+			<text>Whenever a spell resolves, if it was transformed while it was on the stack, create two 1/1 colorless Laborer creature tokens.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/23.png" num="29">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1559,6 +1560,7 @@ Whenever you attack with one or more creatures, remove that many -1/-1 counters 
 				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related>1/1 Laborer token</related>
 		</card>
 		<card>
 			<name>RW04 Banishing Ranger</name>
@@ -1631,7 +1633,7 @@ During each player&apos;s turn, that player may play cards they don&apos;t own e
 		</card>
 		<card>
 			<name>UW01 Grounded Investigation</name>
-			<text>Create a Clue token and a tapped 1/1 colorless Peasant creature token.</text>
+			<text>Create a Clue token and a tapped 1/1 colorless Laborer creature token.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/28.png" num="34">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1644,6 +1646,7 @@ During each player&apos;s turn, that player may play cards they don&apos;t own e
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related>1/1 Laborer token</related>
 		</card>
 		<card>
 			<name>UW03 Revolutionary Healer</name>
@@ -1682,7 +1685,7 @@ During each player&apos;s turn, that player may play cards they don&apos;t own e
 		<card>
 			<name>UW05 Blighted Bard</name>
 			<text>This creature enters with a -1/-1 counter.
-{T}, Remove a -1/-1 counter from a creature you control: Create a 1/1 colorless Peasant creature token. Activate only as a sorcery.</text>
+{T}, Remove a -1/-1 counter from a creature you control: Create a 1/1 colorless Laborer creature token. Activate only as a sorcery.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/31.png" num="38">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1696,6 +1699,7 @@ During each player&apos;s turn, that player may play cards they don&apos;t own e
 				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related>1/1 Laborer token</related>
 		</card>
 		<card>
 			<name>UW06 Mason-Doctor</name>
@@ -1736,12 +1740,12 @@ During each player&apos;s turn, that player may play cards they don&apos;t own e
 			<name>UW08 Wandering Recruiter</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Lifelink
-When this creature enters, create two 1/1 colorless Peasant creature token.</text>
+When this creature enters, create two 1/1 colorless Laborer creature tokens.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/34.png" num="41">ADD</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant Soldier Wanderer</type>
+				<type>Creature — Human Laborer Soldier Wanderer</type>
 				<maintype>Creature</maintype>
 				<manacost>5WW</manacost>
 				<cmc>7</cmc>
@@ -1750,6 +1754,7 @@ When this creature enters, create two 1/1 colorless Peasant creature token.</tex
 				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related>1/1 Laborer token</related>
 		</card>
 		<card>
 			<name>UW09 Fragmented Purge</name>
@@ -1789,7 +1794,7 @@ Equip {2}{W}</text>
 		<card>
 			<name>UW11 Foundational Virtue</name>
 			<text>Enchant creature
-Enchanted creature has &quot;Whenever this creature deals combat damage to a player, create a 1/1 colorless Peasant creature token.&quot;. This text is in square brackets ([]) as long as enchanted creature has foundation. (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+Enchanted creature has &quot;Whenever this creature deals combat damage to a player, create a 1/1 colorless Laborer creature token.&quot;. This text is in square brackets ([]) as long as enchanted creature has foundation. (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/37.png" num="44">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1802,11 +1807,12 @@ Enchanted creature has &quot;Whenever this creature deals combat damage to a pla
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related>1/1 Laborer token</related>
 		</card>
 		<card>
 			<name>UW12 Loyal Wanderings</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Create two 1/1 colorless Peasant creature tokens.</text>
+Create two 1/1 colorless Laborer creature tokens.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/38.png" num="45">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1819,11 +1825,12 @@ Create two 1/1 colorless Peasant creature tokens.</text>
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related>1/1 Laborer token</related>
 		</card>
 		<card>
 			<name>CU02 Deranged Lunarkin</name>
 			<text>{T}, Mill a card or tap an untapped permanent you control: Add {C}.
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/39.png" num="47">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1983,7 +1990,7 @@ Enchanted creature loses all abilities and has power and toughness 1/1.</text>
 			<name>CU12 Moonlit Bauble</name>
 			<text>{T}: Mill a card.
 Sacrifice this artifact: Draw a card.
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/48.png" num="57">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2033,7 +2040,7 @@ Target creature you control gets +0/+3 and gains reach until end of turn. If thi
 		</card>
 		<card>
 			<name>MU01 Ketaro, Traitor</name>
-			<text>Replace &quot;as long as N or more creatures have died this turn&quot; with &quot;as long as N or more creature cards were put into graveyards this turn&quot; in moonflow abilities of cards you own.</text>
+			<text>Whenever a creature you control enters, you may remove a counter from it.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/51.png" num="61">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2087,7 +2094,7 @@ Target creature you control gets +0/+3 and gains reach until end of turn. If thi
 		<card>
 			<name>RU02 Vinki the Reflective</name>
 			<text>Whenever this creature attacks, create a Clue token.
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/54.png" num="64">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2228,7 +2235,7 @@ Whenever you draw a card or wander for the second time each turn, remove two -1/
 		<card>
 			<name>UU06 Flowbringer Lunarkin</name>
 			<text>When this creature enters, return target nonland permanent to its owner&apos;s hand.
-Moonflow 3 (You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/62.png" num="75">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2300,7 +2307,7 @@ Counter target activated ability, triggered ability, [[b]or spell[/b]].</text>
 			<name>UU10 Box of Lunacy</name>
 			<text>When this artifact enters, draw three cards.
 {5}{U}: Sacrifice this artifact.
-Moonflow 4 (You may play this card from your graveyard as long as 4 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/66.png" num="79">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2424,7 +2431,7 @@ Revolt — When this creature enters, if a permanent left the battlefield under 
 		<card>
 			<name>CB07 Lunacy Construct</name>
 			<text>As an additional cost to cast this spell, exile three cards from your graveyard.
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/73.png" num="88">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2545,7 +2552,7 @@ This spell deals 3 damage to any target.</text>
 			<text>As an additional cost to cast this spell, sacrifice a creature or exile three cards from your graveyard.
 When this artifact enters or leaves the battlefield, each opponent discards a card.
 {T}, Sacrifice a creature or exile three cards from your graveyard: Sacrifice this artifact. Activate only as a sorcery.
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/80.png" num="95">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2597,8 +2604,8 @@ When this creature enters, transform target permanent or spell. It can&apos;t tr
 		<card>
 			<name>RB01 Venshi the Absorbative</name>
 			<text>Lifelink
-Cycling—Pay 2 life (Pay 2 life, Discard this card: Draw a card.)
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Cycling—Pay 3 life (Pay 3 life, Discard this card: Draw a card.)
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/83.png" num="99">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2633,7 +2640,7 @@ Moonflow 2 (You may play this card from your graveyard as long as 2 or more crea
 		<card>
 			<name>RB03 Three-Lie Teller</name>
 			<text>When this creature enters, if you cast it from your graveyard, add {B}{B}{B}.
-Moonflow 3 (You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/85.png" num="101">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2774,7 +2781,7 @@ Whenever this creature attacks, you may sacrifice a creature and remove a -1/-1 
 			<name>UB05 Lunarkin Assassin</name>
 			<text>Flash
 Flying
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/93.png" num="110">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3458,7 +3465,7 @@ Formidable — When this creature dies, if creatures you control have total powe
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Giant Peasant</type>
+				<type>Creature — Giant Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>1G</manacost>
 				<cmc>2</cmc>
@@ -3823,7 +3830,7 @@ Search your library for two land cards, reveal them, put them onto the battlefie
 		<card>
 			<name>UG01 Caretaking Figment</name>
 			<text>{T}: Add {G}.
-Moonflow 3 (You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/153.png" num="178">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4114,7 +4121,7 @@ Foundation (When this enters, if you don&apos;t control a Building, create a 0/0
 			<name>CZ02 Soaring Shadow</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Flying
-Moonflow 3 (You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/170.png" num="223">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4222,7 +4229,7 @@ Formidable — When this creature dies, if creatures you control have total powe
 		</card>
 		<card>
 			<name>RM02 Lord of the Isle</name>
-			<text>Reflection cards in your graveyard have Moonflow 1. (You may play those cards from your graveyard as long as 1 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+			<text>Reflection cards in your graveyard have Moonflow. (You may play those cards from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/176.png" num="203">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4390,7 +4397,7 @@ You gain X life and draw X cards.</text>
 		<card>
 			<name>UM02 Lunarkin Kinmage</name>
 			<text>{U}{B}, {T}, Discard a Reflection card: Draw two cards, then discard a card.
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/186.png" num="213">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4619,7 +4626,7 @@ This artifact doesn&apos;t untap during your untap step.
 		<card>
 			<name>RA02 Lunatic Sphere</name>
 			<text>Each spell that would cost less than two mana to cast costs two mana to cast. (Additional mana in the cost may be paid with any type of mana. For example, a spell that would cost {B} to cast costs {1}{B} to cast instead.)
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/199.png" num="231">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4667,7 +4674,7 @@ Moonflow 2 (You may play this card from your graveyard as long as 2 or more crea
 			<name>ML02 The Lunar Isle</name>
 			<text>This land enters tapped.
 {T}: Add {U} or {B}.
-Moonflow 1 (You may play this card from your graveyard as long as 1 or more creatures have died this turn. It enters with a finality counter on it.)
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/202.png" num="234">ADD</set>
 			<prop>
@@ -4827,13 +4834,13 @@ Formidable — {T}: Add {G} or {W}. If creatures you control have total power 8 
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>1/1 Peasant Token ADD</name>
+			<name>1/1 Laborer token ADD</name>
 			<text></text>
-			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/212.png" num="3">ADD</set>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/212.png" num="2">ADD</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Token Creature — Peasant</type>
+				<type>Token Creature — Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>
@@ -4841,14 +4848,6 @@ Formidable — {T}: Add {G} or {W}. If creatures you control have total power 8 
 			</prop>
 			<tablerow>2</tablerow>
 			<token>1</token>
-			<reverse-related>CW02 Hospitable Triclops</reverse-related>
-			<reverse-related>CW07 Elder Populace</reverse-related>
-			<reverse-related>RW03 Purveyor of Change</reverse-related>
-			<reverse-related>UW01 Grounded Investigation</reverse-related>
-			<reverse-related>UW05 Blighted Bard</reverse-related>
-			<reverse-related>UW08 Wandering Recruiter</reverse-related>
-			<reverse-related>UW11 Foundational Virtue</reverse-related>
-			<reverse-related>UW12 Loyal Wanderings</reverse-related>
 		</card>
 		<card>
 			<name>Building Token ADD</name>
@@ -4975,7 +4974,7 @@ Spells you cast of the chosen type cost {1} less to cast.</text>
 			<text>(Whimsybound and grimbound spells are moodbound. Turn this card sideways to indicate grimbound.)
 You&apos;re whimsical if the last non-moodbound spell you&apos;ve cast had mana value 3 or less.
 You&apos;re grim if the last non-moodbound spell you&apos;ve cast had mana value 4 or greater.</text>
-			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/219.png" num="2">ADD</set>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/219.png" num="3">ADD</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5071,7 +5070,7 @@ You&apos;re grim if the last non-moodbound spell you&apos;ve cast had mana value
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>3</manacost>
 				<cmc>3</cmc>
@@ -5089,7 +5088,7 @@ You&apos;re grim if the last non-moodbound spell you&apos;ve cast had mana value
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>4</manacost>
 				<cmc>4</cmc>
@@ -5808,7 +5807,7 @@ Foundation (When this enters, if you don&apos;t control a Building, create a 0/0
 			<name>CM02 Hero of Moon</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
 When this creature enters, surveil 2.
-Moonflow 2
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 ---
 (Back): Villain of Moon</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/261_front.png" num="191a">ADD</set>
@@ -5830,7 +5829,7 @@ Moonflow 2
 			<name>Villain of Moon</name>
 			<text>Grimbound (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater. This is bound in all zones.)
 When this creature enters, surveil 1.
-Moonflow 2
+Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 ---
 (Front): CM02 Hero of Moon</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/261_back.png" num="191b">ADD</set>
@@ -8891,7 +8890,7 @@ Whenever an artifact you control enters or leaves the battlefield, you may pay {
 		</card>
 		<card>
 			<name>Edge of the Beyond</name>
-			<text>{1}, Exile a creature card from your graveyard: Create a tapped Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<text>{1}, Exile a creature card from your graveyard: Create a tapped Treasure token. Activate only once each turn and only as a sorcery. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/AMP-files/img/129.png" num="87">AMP</set>
 			<prop>
 				<layout>normal</layout>
@@ -9671,7 +9670,7 @@ Gain control of target permanent.</text>
 		<card>
 			<name>Grim Revelation</name>
 			<text>Whenever you sacrifice a permanent, put a rite counter on this enchantment.
-At the beginning of your upkeep, if there are 13 or more rite counters on this enchantment, you win the game.</text>
+At the beginning of your upkeep, if there are 20 or more rite counters on this enchantment, you win the game.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/AMP-files/img/174.png" num="95">AMP</set>
 			<prop>
 				<layout>normal</layout>
@@ -10349,7 +10348,7 @@ Sacrifice another sea monster or Shark: Target creature gains hexproof until end
 			<name>Eon Swallower</name>
 			<text>This creature doesn&apos;t untap during its controller&apos;s untap step.
 Untap this creature during each other player&apos;s untap step.
-Whenever this creature deals combat damage to a player, that player skips their next turn.</text>
+Whenever this creature deals combat damage to a player, that player skips their next turn. Put two stun counters on this creature.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/AMP-files/img/213.png" num="52">AMP</set>
 			<prop>
 				<layout>normal</layout>
@@ -10490,12 +10489,12 @@ Nonlegendary creatures you control get +1/+1 for each legendary creature you con
 		</card>
 		<card>
 			<name>Total Devotion</name>
-			<text>Elsewhere 6 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Before you shuffle your deck to start the game, you may put Total Devotion from your elsewhere onto the battlefield. If you do, you can&apos;t cast spells with mana value 5 or less this game.
+			<text>Elsewhere 6
+Before you shuffle your deck to start the game, you may put this card from your elsewhere onto the battlefield. If you do, you can&apos;t cast spells with mana value 5 or less this game.
 At the beginning of your upkeep, choose one that hasn&apos;t been chosen —
 • Create two 1/1 white Cleric creature tokens.
 • Create two tapped Treasure tokens.
-• Total Devotion deals 2 damage to any target.
+• This card deals 2 damage to any target.
 • Draw a card.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/AMP-files/img/221.png" num="1">AMP</set>
 			<prop>
@@ -12971,7 +12970,7 @@ This land enters tapped.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>1</manacost>
 				<cmc>1</cmc>
@@ -15467,7 +15466,7 @@ Invest {3} ({3}: Attach to target non-aura non-investiture permanent you control
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Laborer</type>
+				<type>Creature — Human Tradesperson</type>
 				<maintype>Creature</maintype>
 				<manacost>3G</manacost>
 				<cmc>4</cmc>
@@ -16371,7 +16370,7 @@ Invest {1} ({1}: Attach to target non-aura non-investiture permanent you control
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Laborer</type>
+				<type>Creature — Human Tradesperson</type>
 				<maintype>Creature</maintype>
 				<manacost>WU</manacost>
 				<cmc>2</cmc>
@@ -16901,7 +16900,7 @@ III — You gain 5 life.</text>
 I, II — Draw a card.
 III — Sacrifice a creature.
 ---
-Moonflow 2 (You may play this card from your graveyard as long as 2 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+Moonflow 2 (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/10.png" num="46">PLVBD</set>
 			<prop>
 				<layout>saga</layout>
@@ -16917,8 +16916,8 @@ Moonflow 2 (You may play this card from your graveyard as long as 2 or more crea
 		</card>
 		<card>
 			<name>RM02 Veptet, High Mystic</name>
-			<text>Moonflow 3 (You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)
-During your turns, cards in your graveyard have moonflow 3. (You may play this card from your graveyard as long as 3 or more creatures have died this turn. It enters with a finality counter on it.)</text>
+			<text>Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+During your turns, cards in your graveyard have moonflow.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/11.png" num="41">PLVBD</set>
 			<prop>
 				<layout>normal</layout>
@@ -17427,7 +17426,7 @@ When this creature enters, you may embellish {4}. If you do, exile the top two c
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Merchant</type>
 				<maintype>Creature</maintype>
 				<manacost>1R</manacost>
 				<cmc>2</cmc>
@@ -17444,7 +17443,7 @@ When this creature enters, you may embellish {4}. If you do, exile the top two c
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Bard</type>
 				<maintype>Creature</maintype>
 				<manacost>G</manacost>
 				<cmc>1</cmc>
@@ -17607,7 +17606,7 @@ When this creature enters, draw a card.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Horror Peasant</type>
+				<type>Creature — Human Horror Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>1C/W</manacost>
 				<cmc>2</cmc>
@@ -17624,7 +17623,7 @@ When this creature enters, surveil 2.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Horror Peasant</type>
+				<type>Creature — Human Horror Scout</type>
 				<maintype>Creature</maintype>
 				<manacost>C/U</manacost>
 				<cmc>1</cmc>
@@ -17773,7 +17772,7 @@ III — Add {C}.
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>1</manacost>
 				<cmc>1</cmc>
@@ -17788,7 +17787,7 @@ III — Add {C}.
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>3</manacost>
 				<cmc>3</cmc>
@@ -17890,7 +17889,7 @@ Message—{V}{V} (You may copy this and cast the copy for its message cost.)</te
 		</card>
 		<card>
 			<name>RC03 Leycore of Worldscapes</name>
-			<text>Elsewhere 3 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+			<text>Elsewhere 3
 Your starting elsewhere can only have one card named Leycore of Worldscapes.
 As long as this card is in your elsewhere and at least half of the cards in your starting deck are lands, you may treat the bracketed text as if this card was on the battlefield.
 [[b]At the beginning of each of your main phases, add {C}.[/b]]</text>
@@ -18296,7 +18295,7 @@ A deck may have any number of cards named Relentless Infantry.</text>
 		</card>
 		<card>
 			<name>RW08 Leycore of Minutia</name>
-			<text>Elsewhere 3 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+			<text>Elsewhere 3
 Your starting elsewhere can only have one card named Leycore of Minutia.
 As long as this card is in your elsewhere and each creature card in your starting deck had {W} in its cost and had a mana value of 3 or less, you may treat the bracketed text as if this card was on the battlefield.
 [[b]White spells you cast cost {1} less to cast.[/b]]</text>
@@ -19086,10 +19085,10 @@ When this creature enters, if it&apos;s your turn, end the turn. (Exile all spel
 		</card>
 		<card>
 			<name>RU08 Leycore of Brilliance</name>
-			<text>Elsewhere 3 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+			<text>Elsewhere 3
 Your starting elsewhere can only have one card named Leycore of Brilliance.
 As long as this card is in your elsewhere and each nonpermanent card in your starting deck had {U} in its cost, you may treat the bracketed text as if this card was on the battlefield.
-[[b]If you would discard a nonpermanent card while you have 5 or more cards in hand, exile it. You may cast it for as long as it remains exiled, and it costs {1} less to cast this way.[/b]]</text>
+[[b]If you would discard a nonpermanent card while you have 5 or more cards in hand, exile it. You may cast it for as long as it remains exiled.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/76.png" num="91">SVE</set>
 			<prop>
 				<layout>normal</layout>
@@ -19841,10 +19840,10 @@ A deck may have any number of cards named Relentless Ravens.</text>
 		</card>
 		<card>
 			<name>RB08 Leycore of Remains</name>
-			<text>Elsewhere 3 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+			<text>Elsewhere 3
 Your starting elsewhere can only have one card named Leycore of Remains.
 As long as this card is in your elsewhere, and each creature card in your starting deck had {B} in its cost and had an even mana value, you may treat the bracketed text as if this card was on the battlefield.
-[[b]If you would draw a card, you may instead conjure two Corpse conjurations into your hand.[/b]] (They&apos;re {0} 1/0 creatures with &quot;If this creature dies or this card leaves your graveyard, add {C}.&quot;)</text>
+[[b]If you would draw a card, you may instead conjure two Corpse conjurations into your hand.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/119.png" num="142">SVE</set>
 			<prop>
 				<layout>normal</layout>
@@ -20618,7 +20617,7 @@ Whenever another card that shares a card type with this permanent leaves your gr
 		</card>
 		<card>
 			<name>RR08 Leycore of Inspiration</name>
-			<text>Elsewhere 3 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+			<text>Elsewhere 3
 Your starting elsewhere can only have one card named Leycore of Inspiration.
 As long as this card is in your elsewhere and each nonpermanent card in your starting deck had {R} in its cost, you may treat the bracketed text as if this card was on the battlefield.
 [[b]Whenever you cast a spell, you get {V}.[/b]]</text>
@@ -21391,9 +21390,9 @@ Creatures you control with fleshform counters on them get +0/+1 and have &quot;W
 		</card>
 		<card>
 			<name>RG08 Leycore of Horizons</name>
-			<text>Elsewhere 3 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+			<text>Elsewhere 3
 Your starting elsewhere can only have one card named Leycore of Horizons.
-As long as this card is in your elsewhere, each land card in your starting deck had a different name, and your starting deck contained no more than 5 lands, you may treat the bracketed text as if this card was on the battlefield.
+As long as this card is in your elsewhere and your starting deck contained no more than 5 lands, you may treat the bracketed text as if this card was on the battlefield.
 [[b]If you would draw a card, you may instead search your library for a land that can&apos;t produce a non-{G} color of mana, reveal it, put it into your hand, then shuffle.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/207.png" num="244">SVE</set>
 			<prop>

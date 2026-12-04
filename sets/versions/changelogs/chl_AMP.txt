@@ -1,4 +1,40 @@
-﻿VERSION 20 CHANGELOG
+﻿VERSION 21 CHANGELOG
+====================
+
+
+
+Edge of the Beyond
+rules_text: {1}, Exile a creature card from your graveyard: Create a tapped Treasure token. [i](It's an artifact with “{T}, Sacrifice this token: Add one mana of any color.”)[/i] => {1}, Exile a creature card from your graveyard: Create a tapped Treasure token. Activate only once each turn and only as a sorcery. [i](It's an artifact with “{T}, Sacrifice this token: Add one mana of any color.”)[/i]
+
+Grim Revelation
+rules_text: Whenever you sacrifice a permanent, put a rite counter on this enchantment.
+At the beginning of your upkeep, if there are 13 or more rite counters on this enchantment, you win the game. => Whenever you sacrifice a permanent, put a rite counter on this enchantment.
+At the beginning of your upkeep, if there are 20 or more rite counters on this enchantment, you win the game.
+
+Eon Swallower
+rules_text: This creature doesn't untap during its controller's untap step.
+Untap this creature during each other player's untap step.
+Whenever this creature deals combat damage to a player, that player skips their next turn. => This creature doesn't untap during its controller's untap step.
+Untap this creature during each other player's untap step.
+Whenever this creature deals combat damage to a player, that player skips their next turn. Put two stun counters on this creature.
+
+Total Devotion
+rules_text: Elsewhere 6 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Before you shuffle your deck to start the game, you may put Total Devotion from your elsewhere onto the battlefield. If you do, you can't cast spells with mana value 5 or less this game.
+At the beginning of your upkeep, choose one that hasn't been chosen —
+• Create two 1/1 white Cleric creature tokens.
+• Create two tapped Treasure tokens.
+• Total Devotion deals 2 damage to any target.
+• Draw a card. => Elsewhere 6
+Before you shuffle your deck to start the game, you may put this card from your elsewhere onto the battlefield. If you do, you can't cast spells with mana value 5 or less this game.
+At the beginning of your upkeep, choose one that hasn't been chosen —
+• Create two 1/1 white Cleric creature tokens.
+• Create two tapped Treasure tokens.
+• This card deals 2 damage to any target.
+• Draw a card.
+
+
+VERSION 20 CHANGELOG
 ====================
 
 

@@ -2242,20 +2242,20 @@
         "position": "217"
     },
     {
-        "card_name": "Moodbound Reminder",
+        "card_name": "1/1 Laborer token",
         "number": 2,
         "shape": "token",
         "set": "ADD",
         "rotated": false,
-        "position": "219"
+        "position": "212"
     },
     {
-        "card_name": "1/1 Peasant Token",
+        "card_name": "Moodbound Reminder",
         "number": 3,
         "shape": "token",
         "set": "ADD",
         "rotated": false,
-        "position": "212"
+        "position": "219"
     },
     {
         "card_name": "Building Token",

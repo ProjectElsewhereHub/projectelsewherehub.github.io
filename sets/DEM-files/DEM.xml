@@ -6,7 +6,7 @@
 				<name>DEM</name>
 				<longname>Deus Ex Memoriam</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-11-25</releasedate>
+				<releasedate>2026-12-04</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -867,7 +867,7 @@ This land enters tapped.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Peasant</type>
+				<type>Creature — Human Laborer</type>
 				<maintype>Creature</maintype>
 				<manacost>1</manacost>
 				<cmc>1</cmc>
@@ -3363,7 +3363,7 @@ Invest {3} ({3}: Attach to target non-aura non-investiture permanent you control
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Laborer</type>
+				<type>Creature — Human Tradesperson</type>
 				<maintype>Creature</maintype>
 				<manacost>3G</manacost>
 				<cmc>4</cmc>
@@ -4267,7 +4267,7 @@ Invest {1} ({1}: Attach to target non-aura non-investiture permanent you control
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Laborer</type>
+				<type>Creature — Human Tradesperson</type>
 				<maintype>Creature</maintype>
 				<manacost>WU</manacost>
 				<cmc>2</cmc>

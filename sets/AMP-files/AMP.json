@@ -2724,7 +2724,7 @@
             "number": 87,
             "color_identity": "B",
             "cost": "{B}",
-            "rules_text": "{1}, Exile a creature card from your graveyard: Create a tapped Treasure token. [i](It's an artifact with \u201c{T}, Sacrifice this token: Add one mana of any color.\u201d)[/i]",
+            "rules_text": "{1}, Exile a creature card from your graveyard: Create a tapped Treasure token. Activate only once each turn and only as a sorcery. [i](It's an artifact with \u201c{T}, Sacrifice this token: Add one mana of any color.\u201d)[/i]",
             "flavor_text": "[i]It is said that those who are buried here go on to be reborn as the great creatures of the world.[/i]",
             "pt": "",
             "special_text": "",
@@ -3669,7 +3669,7 @@
             "number": 95,
             "color_identity": "B",
             "cost": "{B}",
-            "rules_text": "Whenever you sacrifice a permanent, put a rite counter on this enchantment.\nAt the beginning of your upkeep, if there are 13 or more rite counters on this enchantment, you win the game.",
+            "rules_text": "Whenever you sacrifice a permanent, put a rite counter on this enchantment.\nAt the beginning of your upkeep, if there are 20 or more rite counters on this enchantment, you win the game.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -4488,7 +4488,7 @@
             "number": 52,
             "color_identity": "U",
             "cost": "{4}{U}{U}",
-            "rules_text": "This creature doesn't untap during its controller's untap step.\nUntap this creature during each other player's untap step.\nWhenever this creature deals combat damage to a player, that player skips their next turn.",
+            "rules_text": "This creature doesn't untap during its controller's untap step.\nUntap this creature during each other player's untap step.\nWhenever this creature deals combat damage to a player, that player skips their next turn. Put two stun counters on this creature.",
             "flavor_text": "[i][/i]",
             "pt": "6/6",
             "special_text": "",
@@ -4656,7 +4656,7 @@
             "number": 1,
             "color_identity": "C",
             "cost": "",
-            "rules_text": "Elsewhere 6 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]\nBefore you shuffle your deck to start the game, you may put Total Devotion from your elsewhere onto the battlefield. If you do, you can't cast spells with mana value 5 or less this game.\nAt the beginning of your upkeep, choose one that hasn't been chosen \u2014\n\u2022 Create two 1/1 white Cleric creature tokens.\n\u2022 Create two tapped Treasure tokens.\n\u2022 Total Devotion deals 2 damage to any target.\n\u2022 Draw a card.",
+            "rules_text": "Elsewhere 6\nBefore you shuffle your deck to start the game, you may put this card from your elsewhere onto the battlefield. If you do, you can't cast spells with mana value 5 or less this game.\nAt the beginning of your upkeep, choose one that hasn't been chosen \u2014\n\u2022 Create two 1/1 white Cleric creature tokens.\n\u2022 Create two tapped Treasure tokens.\n\u2022 This card deals 2 damage to any target.\n\u2022 Draw a card.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -6005,5 +6005,5 @@
             "notes": "!landslot\n!landslot"
         }
     ],
-    "version": 20
+    "version": 21
 }
