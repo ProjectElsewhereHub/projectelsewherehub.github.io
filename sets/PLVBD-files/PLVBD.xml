@@ -6,7 +6,7 @@
 				<name>PLVBD</name>
 				<longname>Preludes: The Village Before the Dream</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -193,9 +193,9 @@ III — You gain 5 life.</text>
 			<name>UM02 Legend of the Lunarkin</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I, II — Draw a card.
-III — Sacrifice a creature.
+III — Sacrifice a permanent.
 ---
-Moonflow 2 (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow 2 (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/10.png" num="46">PLVBD</set>
 			<prop>
 				<layout>saga</layout>
@@ -211,7 +211,7 @@ Moonflow 2 (You may play this card from your graveyard by exiling two noncreatur
 		</card>
 		<card>
 			<name>RM02 Veptet, High Mystic</name>
-			<text>Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+			<text>Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 During your turns, cards in your graveyard have moonflow.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/11.png" num="41">PLVBD</set>
 			<prop>
@@ -266,8 +266,9 @@ III — Target permanent gains lifelink until end of turn. It deals damage equal
 		<card>
 			<name>UM04 Legend of the Solarkin</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I — This Saga gains &quot;Sunfire — This permanent deals damage to each opponent equal to the amount of unspent mana you have. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
-II, III — Add {R} or {G}.</text>
+I, II, III — Add {R} or {G}.
+---
+Sunfire — This permanent deals damage to each opponent equal to the amount of unspent mana you have. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/14.png" num="48">PLVBD</set>
 			<prop>
 				<layout>saga</layout>

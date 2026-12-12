@@ -6,7 +6,7 @@
 				<name>SVE</name>
 				<longname>Solvatim Envisioned</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -119,7 +119,7 @@ Surveil 1.</text>
 		<card>
 			<name>RC02 Cloned Messenger</name>
 			<text>Elsewhere 3 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Message—{V}{V} (You may copy this and cast the copy for its message cost.)</text>
+Message—{V}{V}, {1} (You may copy this and cast the copy for its message cost.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/7.png" num="8">SVE</set>
 			<prop>
 				<layout>normal</layout>
@@ -4177,7 +4177,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 		<card>
 			<name>RA01 Aeon&apos;s Bauble</name>
 			<text>This artifact enters tapped. When it enters, look at the top card of target player&apos;s library.
-{T}, Sacrifice this artifact: Draw a card.</text>
+{T}, Discard a card, Sacrifice this artifact: Surveil 2, then draw a card.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/238.png" num="276">SVE</set>
 			<prop>
 				<layout>normal</layout>
@@ -4351,8 +4351,8 @@ This land enters tapped. When it enters, you get {V}{V} (two vision counters).</
 		</card>
 		<card>
 			<name>CL11 Authorized Gateway</name>
-			<text>Authorized Gateway enters tapped.
-When Authorized Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {W}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/249.png" num="288">SVE</set>
 			<prop>
@@ -4368,8 +4368,8 @@ When Authorized Gateway enters, return a non-Portal land you control to its owne
 		</card>
 		<card>
 			<name>CL12 Optimized Gateway</name>
-			<text>Optimized Gateway enters tapped.
-When Optimized Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {U}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/250.png" num="289">SVE</set>
 			<prop>
@@ -4385,8 +4385,8 @@ When Optimized Gateway enters, return a non-Portal land you control to its owner
 		</card>
 		<card>
 			<name>CL13 Dominated Gateway</name>
-			<text>Dominated Gateway enters tapped.
-When Dominated Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {B}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/251.png" num="290">SVE</set>
 			<prop>
@@ -4402,8 +4402,8 @@ When Dominated Gateway enters, return a non-Portal land you control to its owner
 		</card>
 		<card>
 			<name>CL14 Randomized Gateway</name>
-			<text>Randomized Gateway enters tapped.
-When Randomized Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {R}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/252.png" num="291">SVE</set>
 			<prop>
@@ -4419,8 +4419,8 @@ When Randomized Gateway enters, return a non-Portal land you control to its owne
 		</card>
 		<card>
 			<name>CL15 Challenging Gateway</name>
-			<text>Challenging Gateway enters tapped.
-When Challenging Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {G}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/253.png" num="292">SVE</set>
 			<prop>

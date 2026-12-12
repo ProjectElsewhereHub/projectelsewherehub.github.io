@@ -1,4 +1,55 @@
-﻿VERSION 16 CHANGELOG
+﻿VERSION 17 CHANGELOG
+====================
+
+
+
+RC02 Cloned Messenger
+rules_text: Elsewhere 3 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Message—{V}{V} [i](You may copy this and cast the copy for its message cost.)[/i] => Elsewhere 3 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Message—{V}{V}, {1} [i](You may copy this and cast the copy for its message cost.)[/i]
+
+RA01 Aeon's Bauble
+rules_text: This artifact enters tapped. When it enters, look at the top card of target player's library.
+{T}, Sacrifice this artifact: Draw a card. => This artifact enters tapped. When it enters, look at the top card of target player's library.
+{T}, Discard a card, Sacrifice this artifact: Surveil 2, then draw a card.
+
+CL11 Authorized Gateway
+rules_text: Authorized Gateway enters tapped.
+When Authorized Gateway enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {W}. => This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {W}.
+
+CL12 Optimized Gateway
+rules_text: Optimized Gateway enters tapped.
+When Optimized Gateway enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {U}. => This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {U}.
+
+CL13 Dominated Gateway
+rules_text: Dominated Gateway enters tapped.
+When Dominated Gateway enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {B}. => This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {B}.
+
+CL14 Randomized Gateway
+rules_text: Randomized Gateway enters tapped.
+When Randomized Gateway enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {R}. => This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {R}.
+
+CL15 Challenging Gateway
+rules_text: Challenging Gateway enters tapped.
+When Challenging Gateway enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {G}. => This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner's hand. Create a tapped token that's a copy of the returned land.
+{T}: Add {G}.
+
+
+VERSION 16 CHANGELOG
 ====================
 
 

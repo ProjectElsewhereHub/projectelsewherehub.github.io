@@ -225,10 +225,10 @@
             "number": 46,
             "color_identity": "UB",
             "cost": "{U}{B}",
-            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI, II \u2014 Draw a card.\nIII \u2014 Sacrifice a creature.\n---\nMoonflow 2 [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]",
+            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI, II \u2014 Draw a card.\nIII \u2014 Sacrifice a permanent.\n---\nMoonflow 2 [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
-            "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI, II \u2014 Draw a card.\nIII \u2014 Sacrifice a creature.\n---\nMoonflow 2 [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]",
+            "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI, II \u2014 Draw a card.\nIII \u2014 Sacrifice a permanent.\n---\nMoonflow 2 [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]",
             "shape": "saga",
             "set": "PLVBD",
             "loyalty": "",
@@ -246,7 +246,7 @@
             "number": 41,
             "color_identity": "UB",
             "cost": "{1}{U}{B}",
-            "rules_text": "Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]\nDuring your turns, cards in your graveyard have moonflow.",
+            "rules_text": "Moonflow [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]\nDuring your turns, cards in your graveyard have moonflow.",
             "flavor_text": "[i][/i]",
             "pt": "3/3",
             "special_text": "",
@@ -309,10 +309,10 @@
             "number": 48,
             "color_identity": "RG",
             "cost": "{R}{G}",
-            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 This Saga gains \u201cSunfire \u2014 This permanent deals damage to each opponent equal to the amount of unspent mana you have. [i](Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card's sunfire ability.)[/i]\nII, III \u2014 Add {R} or {G}.",
+            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI, II, III \u2014 Add {R} or {G}.\n---\nSunfire \u2014 This permanent deals damage to each opponent equal to the amount of unspent mana you have. [i](Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card's sunfire ability.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
-            "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 This Saga gains \u201cSunfire \u2014 This permanent deals damage to each opponent equal to the amount of unspent mana you have. [i](Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card's sunfire ability.)[/i]\nII, III \u2014 Add {R} or {G}.",
+            "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI, II, III \u2014 Add {R} or {G}.\n---\nSunfire \u2014 This permanent deals damage to each opponent equal to the amount of unspent mana you have. [i](Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card's sunfire ability.)[/i]",
             "shape": "saga",
             "set": "PLVBD",
             "loyalty": "",
@@ -1268,5 +1268,5 @@
             "notes": ""
         }
     ],
-    "version": 3
+    "version": 4
 }

@@ -1,4 +1,49 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+
+
+UM02 Legend of the Lunarkin
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a creature.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a permanent.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a creature.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a permanent.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+RM02 Veptet, High Mystic
+rules_text: Moonflow [i](You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+During your turns, cards in your graveyard have moonflow. => Moonflow [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+During your turns, cards in your graveyard have moonflow.
+
+UM04 Legend of the Solarkin
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — This Saga gains “Sunfire — This permanent deals damage to each opponent equal to the amount of unspent mana you have. [i](Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card's sunfire ability.)[/i]
+II, III — Add {R} or {G}. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II, III — Add {R} or {G}.
+---
+Sunfire — This permanent deals damage to each opponent equal to the amount of unspent mana you have. [i](Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card's sunfire ability.)[/i]
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — This Saga gains “Sunfire — This permanent deals damage to each opponent equal to the amount of unspent mana you have. [i](Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card's sunfire ability.)[/i]
+II, III — Add {R} or {G}. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II, III — Add {R} or {G}.
+---
+Sunfire — This permanent deals damage to each opponent equal to the amount of unspent mana you have. [i](Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card's sunfire ability.)[/i]
+
+
+VERSION 3 CHANGELOG
 ====================
 
 

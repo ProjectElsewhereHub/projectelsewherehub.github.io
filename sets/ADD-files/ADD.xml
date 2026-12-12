@@ -6,7 +6,7 @@
 				<name>ADD</name>
 				<longname>A Dream of Darkness</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -75,7 +75,7 @@ When this creature dies, if it had seven -1/-1 counters on it, draw seven cards.
 		</card>
 		<card>
 			<name>RC02 Minion of Lunacy</name>
-			<text>Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+			<text>Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/4.png" num="7">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -689,7 +689,7 @@ Create two 1/1 colorless Laborer creature tokens.</text>
 		<card>
 			<name>CU02 Deranged Lunarkin</name>
 			<text>{T}, Mill a card or tap an untapped permanent you control: Add {C}.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/39.png" num="47">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -849,7 +849,7 @@ Enchanted creature loses all abilities and has power and toughness 1/1.</text>
 			<name>CU12 Moonlit Bauble</name>
 			<text>{T}: Mill a card.
 Sacrifice this artifact: Draw a card.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/48.png" num="57">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -953,7 +953,7 @@ Target creature you control gets +0/+3 and gains reach until end of turn. If thi
 		<card>
 			<name>RU02 Vinki the Reflective</name>
 			<text>Whenever this creature attacks, create a Clue token.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/54.png" num="64">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1057,7 +1057,7 @@ Wander twice. (Reveal the top card of your library. If it&apos;s a land, put a W
 		</card>
 		<card>
 			<name>UU04 Pacifist Fireborn</name>
-			<text>Sunfire — You may pay {2}{U}. If you do, draw a card. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+			<text>Sunfire — You may pay {2}{U}. If you do, draw a card. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 Whenever you activate a sunfire ability, mill a card.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/60.png" num="73">ADD</set>
 			<prop>
@@ -1094,7 +1094,7 @@ Whenever you draw a card or wander for the second time each turn, remove two -1/
 		<card>
 			<name>UU06 Flowbringer Lunarkin</name>
 			<text>When this creature enters, return target nonland permanent to its owner&apos;s hand.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/62.png" num="75">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1166,7 +1166,7 @@ Counter target activated ability, triggered ability, [[b]or spell[/b]].</text>
 			<name>UU10 Box of Lunacy</name>
 			<text>When this artifact enters, draw three cards.
 {5}{U}: Sacrifice this artifact.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/66.png" num="79">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1290,7 +1290,7 @@ Revolt — When this creature enters, if a permanent left the battlefield under 
 		<card>
 			<name>CB07 Lunacy Construct</name>
 			<text>As an additional cost to cast this spell, exile three cards from your graveyard.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/73.png" num="88">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1411,7 +1411,7 @@ This spell deals 3 damage to any target.</text>
 			<text>As an additional cost to cast this spell, sacrifice a creature or exile three cards from your graveyard.
 When this artifact enters or leaves the battlefield, each opponent discards a card.
 {T}, Sacrifice a creature or exile three cards from your graveyard: Sacrifice this artifact. Activate only as a sorcery.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/80.png" num="95">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1464,7 +1464,7 @@ When this creature enters, transform target permanent or spell. It can&apos;t tr
 			<name>RB01 Venshi the Absorbative</name>
 			<text>Lifelink
 Cycling—Pay 3 life (Pay 3 life, Discard this card: Draw a card.)
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/83.png" num="99">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1499,7 +1499,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 		<card>
 			<name>RB03 Three-Lie Teller</name>
 			<text>When this creature enters, if you cast it from your graveyard, add {B}{B}{B}.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/85.png" num="101">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1640,7 +1640,7 @@ Whenever this creature attacks, you may sacrifice a creature and remove a -1/-1 
 			<name>UB05 Lunarkin Assassin</name>
 			<text>Flash
 Flying
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/93.png" num="110">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1777,7 +1777,7 @@ Return target creature card from your graveyard to the battlefield.</text>
 		</card>
 		<card>
 			<name>CR02 Sunfire Trainee</name>
-			<text>Sunfire — Add {R} or this creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+			<text>Sunfire — Add {R} or this creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 This creature gets +1/+1 as long as you&apos;re grim. (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/101.png" num="119">ADD</set>
 			<prop>
@@ -1832,7 +1832,7 @@ Menace</text>
 		<card>
 			<name>CR06 Blazebolt Crossbowman</name>
 			<text>Reach
-Sunfire — This creature gets +2/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — This creature gets +2/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/104.png" num="123">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2017,7 +2017,7 @@ Wander. (Reveal the top card of your library. If it&apos;s a land, put a Wandere
 		</card>
 		<card>
 			<name>RR02 Raflegos the Passionate</name>
-			<text>Sunfire — Add one mana of any color. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+			<text>Sunfire — Add one mana of any color. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 You don&apos;t lose unspent mana as steps and phases end.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/115.png" num="136">ADD</set>
 			<prop>
@@ -2337,7 +2337,7 @@ Formidable — When this creature dies, if creatures you control have total powe
 		<card>
 			<name>CG03 Sun-Basking Caretaker</name>
 			<text>{T}: Add {G}.
-Sunfire — Add {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — Add {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/133.png" num="156">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2355,7 +2355,7 @@ Sunfire — Add {G}. (Exile a creature card from your graveyard as a sorcery onc
 		<card>
 			<name>CG05 Sun-Flame Berserker</name>
 			<text>Trample
-Sunfire — Add {G} or this creature gets +0/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — Add {G} or this creature gets +0/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/134.png" num="158">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2548,7 +2548,7 @@ Whenever this creature deals combat damage to a player, that player mills that m
 		<card>
 			<name>MG02 Solatic</name>
 			<text>Vigilance
-Sunfire — Mill three cards. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+Sunfire — Mill three cards. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 Exile three noncreature cards from your graveyard: Return this card from your graveyard to your hand.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/145.png" num="170">ADD</set>
 			<prop>
@@ -2566,7 +2566,7 @@ Exile three noncreature cards from your graveyard: Return this card from your gr
 		</card>
 		<card>
 			<name>RG01 Sufelia the Devout</name>
-			<text>Sunfire — Add {G} or this creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+			<text>Sunfire — Add {G} or this creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/146.png" num="171">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2689,7 +2689,7 @@ Search your library for two land cards, reveal them, put them onto the battlefie
 		<card>
 			<name>UG01 Caretaking Figment</name>
 			<text>{T}: Add {G}.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/153.png" num="178">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2775,7 +2775,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 		<card>
 			<name>UG07 Dreadmawform Solarkin</name>
 			<text>Trample
-Sunfire — This creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — This creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/158.png" num="184">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2980,7 +2980,7 @@ Foundation (When this enters, if you don&apos;t control a Building, create a 0/0
 			<name>CZ02 Soaring Shadow</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Flying
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/170.png" num="223">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3018,7 +3018,7 @@ Revolt — At the beginning of your end step, if a permanent left the battlefiel
 			<name>CZ04 Crushing Flame</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Trample
-Sunfire — This creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — This creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/172.png" num="225">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3122,7 +3122,7 @@ Formidable — When this creature dies, if creatures you control have total powe
 		</card>
 		<card>
 			<name>RM04 Lord of the Summit</name>
-			<text>Other Elementals you control have &quot;Sunfire — Add {R}{G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+			<text>Other Elementals you control have &quot;Sunfire — Add {R}{G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/178.png" num="205">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3256,7 +3256,7 @@ You gain X life and draw X cards.</text>
 		<card>
 			<name>UM02 Lunarkin Kinmage</name>
 			<text>{U}{B}, {T}, Discard a Reflection card: Draw two cards, then discard a card.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/186.png" num="213">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3291,7 +3291,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 		</card>
 		<card>
 			<name>UM04 Solarkin Kinmage</name>
-			<text>Sunfire — Add {R} or {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+			<text>Sunfire — Add {R} or {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 RG, {T}, Discard an Elemental card: Add RRGG. Mill four cards.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/188.png" num="215">ADD</set>
 			<prop>
@@ -3485,7 +3485,7 @@ This artifact doesn&apos;t untap during your untap step.
 		<card>
 			<name>RA02 Lunatic Sphere</name>
 			<text>Each spell that would cost less than two mana to cast costs two mana to cast. (Additional mana in the cost may be paid with any type of mana. For example, a spell that would cost {B} to cast costs {1}{B} to cast instead.)
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/199.png" num="231">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3533,7 +3533,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 			<name>ML02 The Lunar Isle</name>
 			<text>This land enters tapped.
 {T}: Add {U} or {B}.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/202.png" num="234">ADD</set>
 			<prop>
@@ -3567,7 +3567,7 @@ Revolt — At the beginning of your end step, if a permanent left the battlefiel
 		<card>
 			<name>ML04 The Solar Summit</name>
 			<text>This land enters tapped.
-Sunfire — Add {R} or {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+Sunfire — Add {R} or {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 {T}: Add {R} or {G}.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/204.png" num="236">ADD</set>
 			<prop>
@@ -4666,7 +4666,7 @@ Foundation (When this enters, if you don&apos;t control a Building, create a 0/0
 			<name>CM02 Hero of Moon</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
 When this creature enters, surveil 2.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 ---
 (Back): Villain of Moon</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/261_front.png" num="191a">ADD</set>
@@ -4688,7 +4688,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 			<name>Villain of Moon</name>
 			<text>Grimbound (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater. This is bound in all zones.)
 When this creature enters, surveil 1.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 ---
 (Front): CM02 Hero of Moon</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/261_back.png" num="191b">ADD</set>
@@ -4752,7 +4752,7 @@ Revolt — At the beginning of your end step, if a permanent left the battlefiel
 		<card>
 			<name>CM04 Hero of Sun</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
-Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 ---
 (Back): Villain of Sun</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/265_front.png" num="193a">ADD</set>
@@ -4773,7 +4773,7 @@ Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card f
 		<card>
 			<name>Villain of Sun</name>
 			<text>Grimbound (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater. This is bound in all zones.)
-Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 ---
 (Front): CM04 Hero of Sun</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/265_back.png" num="193b">ADD</set>

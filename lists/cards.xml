@@ -5,37 +5,43 @@
 				<name>AAE</name>
 				<longname>Amplalo at Epoch</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 			<set>
 				<name>ADD</name>
 				<longname>A Dream of Darkness</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 			<set>
 				<name>AMP</name>
 				<longname>Amplalo, Realm of the Colossi</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 			<set>
 				<name>DEM</name>
 				<longname>Deus Ex Memoriam</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
+			</set>
+			<set>
+				<name>ILBTD</name>
+				<longname>Interludes: Between Two Dreams</longname>
+				<settype>Custom</settype>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 			<set>
 				<name>PLVBD</name>
 				<longname>Preludes: The Village Before the Dream</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 			<set>
 				<name>SVE</name>
 				<longname>Solvatim Envisioned</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-04</releasedate>
+				<releasedate>2026-12-12</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -1216,7 +1222,7 @@ When this creature dies, if it had seven -1/-1 counters on it, draw seven cards.
 		</card>
 		<card>
 			<name>RC02 Minion of Lunacy</name>
-			<text>Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+			<text>Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/4.png" num="7">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1830,7 +1836,7 @@ Create two 1/1 colorless Laborer creature tokens.</text>
 		<card>
 			<name>CU02 Deranged Lunarkin</name>
 			<text>{T}, Mill a card or tap an untapped permanent you control: Add {C}.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/39.png" num="47">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1990,7 +1996,7 @@ Enchanted creature loses all abilities and has power and toughness 1/1.</text>
 			<name>CU12 Moonlit Bauble</name>
 			<text>{T}: Mill a card.
 Sacrifice this artifact: Draw a card.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/48.png" num="57">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2094,7 +2100,7 @@ Target creature you control gets +0/+3 and gains reach until end of turn. If thi
 		<card>
 			<name>RU02 Vinki the Reflective</name>
 			<text>Whenever this creature attacks, create a Clue token.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/54.png" num="64">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2198,7 +2204,7 @@ Wander twice. (Reveal the top card of your library. If it&apos;s a land, put a W
 		</card>
 		<card>
 			<name>UU04 Pacifist Fireborn</name>
-			<text>Sunfire — You may pay {2}{U}. If you do, draw a card. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+			<text>Sunfire — You may pay {2}{U}. If you do, draw a card. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 Whenever you activate a sunfire ability, mill a card.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/60.png" num="73">ADD</set>
 			<prop>
@@ -2235,7 +2241,7 @@ Whenever you draw a card or wander for the second time each turn, remove two -1/
 		<card>
 			<name>UU06 Flowbringer Lunarkin</name>
 			<text>When this creature enters, return target nonland permanent to its owner&apos;s hand.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/62.png" num="75">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2307,7 +2313,7 @@ Counter target activated ability, triggered ability, [[b]or spell[/b]].</text>
 			<name>UU10 Box of Lunacy</name>
 			<text>When this artifact enters, draw three cards.
 {5}{U}: Sacrifice this artifact.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/66.png" num="79">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2431,7 +2437,7 @@ Revolt — When this creature enters, if a permanent left the battlefield under 
 		<card>
 			<name>CB07 Lunacy Construct</name>
 			<text>As an additional cost to cast this spell, exile three cards from your graveyard.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/73.png" num="88">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2552,7 +2558,7 @@ This spell deals 3 damage to any target.</text>
 			<text>As an additional cost to cast this spell, sacrifice a creature or exile three cards from your graveyard.
 When this artifact enters or leaves the battlefield, each opponent discards a card.
 {T}, Sacrifice a creature or exile three cards from your graveyard: Sacrifice this artifact. Activate only as a sorcery.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/80.png" num="95">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2605,7 +2611,7 @@ When this creature enters, transform target permanent or spell. It can&apos;t tr
 			<name>RB01 Venshi the Absorbative</name>
 			<text>Lifelink
 Cycling—Pay 3 life (Pay 3 life, Discard this card: Draw a card.)
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/83.png" num="99">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2640,7 +2646,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 		<card>
 			<name>RB03 Three-Lie Teller</name>
 			<text>When this creature enters, if you cast it from your graveyard, add {B}{B}{B}.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/85.png" num="101">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2781,7 +2787,7 @@ Whenever this creature attacks, you may sacrifice a creature and remove a -1/-1 
 			<name>UB05 Lunarkin Assassin</name>
 			<text>Flash
 Flying
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/93.png" num="110">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2918,7 +2924,7 @@ Return target creature card from your graveyard to the battlefield.</text>
 		</card>
 		<card>
 			<name>CR02 Sunfire Trainee</name>
-			<text>Sunfire — Add {R} or this creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+			<text>Sunfire — Add {R} or this creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 This creature gets +1/+1 as long as you&apos;re grim. (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/101.png" num="119">ADD</set>
 			<prop>
@@ -2973,7 +2979,7 @@ Menace</text>
 		<card>
 			<name>CR06 Blazebolt Crossbowman</name>
 			<text>Reach
-Sunfire — This creature gets +2/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — This creature gets +2/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/104.png" num="123">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3158,7 +3164,7 @@ Wander. (Reveal the top card of your library. If it&apos;s a land, put a Wandere
 		</card>
 		<card>
 			<name>RR02 Raflegos the Passionate</name>
-			<text>Sunfire — Add one mana of any color. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+			<text>Sunfire — Add one mana of any color. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 You don&apos;t lose unspent mana as steps and phases end.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/115.png" num="136">ADD</set>
 			<prop>
@@ -3478,7 +3484,7 @@ Formidable — When this creature dies, if creatures you control have total powe
 		<card>
 			<name>CG03 Sun-Basking Caretaker</name>
 			<text>{T}: Add {G}.
-Sunfire — Add {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — Add {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/133.png" num="156">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3496,7 +3502,7 @@ Sunfire — Add {G}. (Exile a creature card from your graveyard as a sorcery onc
 		<card>
 			<name>CG05 Sun-Flame Berserker</name>
 			<text>Trample
-Sunfire — Add {G} or this creature gets +0/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — Add {G} or this creature gets +0/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/134.png" num="158">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3689,7 +3695,7 @@ Whenever this creature deals combat damage to a player, that player mills that m
 		<card>
 			<name>MG02 Solatic</name>
 			<text>Vigilance
-Sunfire — Mill three cards. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+Sunfire — Mill three cards. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 Exile three noncreature cards from your graveyard: Return this card from your graveyard to your hand.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/145.png" num="170">ADD</set>
 			<prop>
@@ -3707,7 +3713,7 @@ Exile three noncreature cards from your graveyard: Return this card from your gr
 		</card>
 		<card>
 			<name>RG01 Sufelia the Devout</name>
-			<text>Sunfire — Add {G} or this creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+			<text>Sunfire — Add {G} or this creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/146.png" num="171">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3830,7 +3836,7 @@ Search your library for two land cards, reveal them, put them onto the battlefie
 		<card>
 			<name>UG01 Caretaking Figment</name>
 			<text>{T}: Add {G}.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/153.png" num="178">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3916,7 +3922,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 		<card>
 			<name>UG07 Dreadmawform Solarkin</name>
 			<text>Trample
-Sunfire — This creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — This creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/158.png" num="184">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4121,7 +4127,7 @@ Foundation (When this enters, if you don&apos;t control a Building, create a 0/0
 			<name>CZ02 Soaring Shadow</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Flying
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/170.png" num="223">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4159,7 +4165,7 @@ Revolt — At the beginning of your end step, if a permanent left the battlefiel
 			<name>CZ04 Crushing Flame</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Trample
-Sunfire — This creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+Sunfire — This creature gets +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/172.png" num="225">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4263,7 +4269,7 @@ Formidable — When this creature dies, if creatures you control have total powe
 		</card>
 		<card>
 			<name>RM04 Lord of the Summit</name>
-			<text>Other Elementals you control have &quot;Sunfire — Add {R}{G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
+			<text>Other Elementals you control have &quot;Sunfire — Add {R}{G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/178.png" num="205">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4397,7 +4403,7 @@ You gain X life and draw X cards.</text>
 		<card>
 			<name>UM02 Lunarkin Kinmage</name>
 			<text>{U}{B}, {T}, Discard a Reflection card: Draw two cards, then discard a card.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/186.png" num="213">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4432,7 +4438,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 		</card>
 		<card>
 			<name>UM04 Solarkin Kinmage</name>
-			<text>Sunfire — Add {R} or {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+			<text>Sunfire — Add {R} or {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 RG, {T}, Discard an Elemental card: Add RRGG. Mill four cards.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/188.png" num="215">ADD</set>
 			<prop>
@@ -4626,7 +4632,7 @@ This artifact doesn&apos;t untap during your untap step.
 		<card>
 			<name>RA02 Lunatic Sphere</name>
 			<text>Each spell that would cost less than two mana to cast costs two mana to cast. (Additional mana in the cost may be paid with any type of mana. For example, a spell that would cost {B} to cast costs {1}{B} to cast instead.)
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/199.png" num="231">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4674,7 +4680,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 			<name>ML02 The Lunar Isle</name>
 			<text>This land enters tapped.
 {T}: Add {U} or {B}.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/202.png" num="234">ADD</set>
 			<prop>
@@ -4708,7 +4714,7 @@ Revolt — At the beginning of your end step, if a permanent left the battlefiel
 		<card>
 			<name>ML04 The Solar Summit</name>
 			<text>This land enters tapped.
-Sunfire — Add {R} or {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+Sunfire — Add {R} or {G}. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 {T}: Add {R} or {G}.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/204.png" num="236">ADD</set>
 			<prop>
@@ -5807,7 +5813,7 @@ Foundation (When this enters, if you don&apos;t control a Building, create a 0/0
 			<name>CM02 Hero of Moon</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
 When this creature enters, surveil 2.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 ---
 (Back): Villain of Moon</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/261_front.png" num="191a">ADD</set>
@@ -5829,7 +5835,7 @@ Moonflow (You may play this card from your graveyard by exiling two noncreature 
 			<name>Villain of Moon</name>
 			<text>Grimbound (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater. This is bound in all zones.)
 When this creature enters, surveil 1.
-Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 ---
 (Front): CM02 Hero of Moon</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/261_back.png" num="191b">ADD</set>
@@ -5893,7 +5899,7 @@ Revolt — At the beginning of your end step, if a permanent left the battlefiel
 		<card>
 			<name>CM04 Hero of Sun</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
-Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 ---
 (Back): Villain of Sun</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/265_front.png" num="193a">ADD</set>
@@ -5914,7 +5920,7 @@ Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card f
 		<card>
 			<name>Villain of Sun</name>
 			<text>Grimbound (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater. This is bound in all zones.)
-Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
+Sunfire — This creature gets +1/+0 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)
 ---
 (Front): CM04 Hero of Sun</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/265_back.png" num="193b">ADD</set>
@@ -16716,6 +16722,1076 @@ When this creature dies, destroy all creatures.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
+			<name>RC01 The Wanderer Takes Flight</name>
+			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — Draw a card.
+II — Add {C}{C}.
+III — Exile target nonland permanent.
+---
+Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/0.png" num="6">ILBTD</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Kindred Enchantment — Saga Wanderer</type>
+				<maintype>Enchantment</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>RM01 V&apos;Golthor, New Regime Mayor</name>
+			<text>Descend 4 — As long as there are four or more permanent cards in your graveyard, spells you cast have convoke. (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature&apos;s color.)
+Descend 8 — As long as there are eight or more permanent cards in your graveyard, spells you cast have delve. (Each card you exile from your graveyard while casting this spell pays for {1}.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/1.png" num="36">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2WB</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RM02 Vaeget, Higher Mind</name>
+			<text>Flying
+Astralheft 3 — Discard a card, then draw a card. (When this permanent enters, you may exile three cards from your graveyard to trigger the astralheft ability, or you may mill a card.)
+Whenever this creature attacks, you may discard your hand. If you do, trigger all astralheft abilities you control.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/2.png" num="37">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2UR</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RM04 The Radiont Warrior</name>
+			<text>This creature has first strike during your turn.
+Play with the top card of your library revealed.
+This creature has all sunfire abilities of the top card of your library.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/3.png" num="39">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RM03 The Looping Mob</name>
+			<text>Trample
+Whenever this creature deals combat damage to a player, target player mills that many cards.
+Play with the top card of your library revealed.
+You may play cards with moonflow from the top of your library as if it was your graveyard.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/4.png" num="38">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Laborer</type>
+				<maintype>Creature</maintype>
+				<manacost>1BG</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RM05 Geran, Worldshifted Mason</name>
+			<text>Whenever a Building you control attacks, at the beginning of your next main phase, activate an amount of mana abilities from among lands you control without paying their costs equal to that Building&apos;s power.
+Lands you control have foundation. (When they enter, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/5.png" num="40">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3GU</manacost>
+				<cmc>5</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>1/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RC02 Abandoned Wanderings</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Create three 1/1 colorless Wanderer creature tokens.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/6.png" num="7">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Kindred Sorcery — Wanderer</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>3</tablerow>
+			<related>1/1 Wanderer token</related>
+		</card>
+		<card>
+			<name>1/1 Wanderer token ILBTD</name>
+			<text></text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/7.png" num="1">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Wanderer</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>RW01 Emissary of Obliteration</name>
+			<text>Devoid (This card has no color.)
+Flying
+When this creature enters, if you cast it, destroy all other creatures. If no {W} was spend to cast it, sacrifice it.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/8.png" num="12">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>4C/WC/W</manacost>
+				<cmc>6</cmc>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CC02 Cryptborn Essence</name>
+			<text>Sacrifice this enchantment: Exile target player&apos;s graveyard. Activate only as a sorcery.
+Cycling {3} ({3}, Discard this card: Draw a card.)</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/9.png" num="2">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>0</manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UZ01 Crumbling Void</name>
+			<text>Devoid (This card has no color.)
+Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
+[[b]Whenever this creature attacks, put a -1/-1 counter on it at end of combat.[/b]]</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/10.png" num="46">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wall Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>C/WC/U</manacost>
+				<cmc>2</cmc>
+				<coloridentity>WU</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UZ02 Waning Void</name>
+			<text>Devoid (This card has no color.)
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+{2}, Sacrifice this creature: Put a card exiled with it into its owner&apos;s hand.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/11.png" num="47">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Reflection Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>C/UC/B</manacost>
+				<cmc>2</cmc>
+				<coloridentity>UB</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UZ03 Faltering Void</name>
+			<text>Devoid (This card has no color.)
+Revolt — Creatures you control enter with a -1/-1 counter unless a permanent has left the battlefield under your control this turn.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/12.png" num="48">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>C/BC/R</manacost>
+				<cmc>2</cmc>
+				<coloridentity>BR</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UZ04 Setting Void</name>
+			<text>Devoid (This card has no color.)
+Sunfire — Return target land card from your graveyard to the battlefield. Put a rubble counter on it. For as long as it has a rubble counter on it, if it would add one or more non-{C} mana, add that much {C} instead. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/13.png" num="49">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>C/RC/G</manacost>
+				<cmc>2</cmc>
+				<coloridentity>RG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UZ05 Shrinking Void</name>
+			<text>Devoid (This card has no color.)
+Formidable — At the beginning of your end step, if creatures you control have total power 8 or greater, you may put a -1/-1 counter on this creature. If you do, draw a card.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/14.png" num="50">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Giant Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>C/GC/W</manacost>
+				<cmc>2</cmc>
+				<coloridentity>WG</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>MC01 The New Dreamfated</name>
+			<text>If this creature&apos;s power is negative, it assigns combat damage as though his power were positive.
+Whenever this creature attacks, put a -1/-1 counter on it.
+When this creature dies, if its toughness was 0, draw two cards.</text>
+			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/15.png" num="3">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Homunculus</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>0/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RU01 Emissary of Enlightenment</name>
+			<text>Devoid (This card has no color.)
+Vigilance
+When this creature enters, if you cast it, draw two cards. If no {U} was spend to cast it, sacrifice it and discard a card.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/16.png" num="17">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>2C/UC/U</manacost>
+				<cmc>4</cmc>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RB01 Emissary of Absolution</name>
+			<text>Devoid (This card has no color.)
+Menace
+When this creature enters, if you cast it, exile target creature. If no {B} was spend to cast this creature, sacrifice it.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/17.png" num="22">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>3C/BC/B</manacost>
+				<cmc>5</cmc>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RR01 Emissary of Consumption</name>
+			<text>Devoid (This card has no color.)
+Reach
+When this creature enters, if you cast it, add {C}{C}{C}. If no {R} was spend to cast it, sacrifice it.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/18.png" num="27">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>1C/RC/R</manacost>
+				<cmc>3</cmc>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RG01 Emissary of Expansion</name>
+			<text>Devoid (This card has no color.)
+Vigilance
+When this creature enters, if you cast it, search your library for five land cards, put them onto the battlefield tapped, then shuffle. If no {G} was spend to cast this creature, sacrifice it.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/19.png" num="32">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>5C/GC/G</manacost>
+				<cmc>7</cmc>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>MC02 Dream Again</name>
+			<text>You may cast any number of spells with mana value 2 or less from your hand without paying their mana costs.</text>
+			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/20.png" num="4">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>MC03 Essence of Mox</name>
+			<text>{T}, Tap three untapped permanents you control: Add one mana of any color.</text>
+			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/21.png" num="5">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>0</manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CW01 It That Eats the Flesh</name>
+			<text>Devoid (This card has no color.)</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/22.png" num="10">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>C/W</manacost>
+				<cmc>1</cmc>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU01 Soarer of Unseen Winds</name>
+			<text>Devoid (This card has no color.)
+Flying</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/23.png" num="15">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Drake Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>2C/U</manacost>
+				<cmc>3</cmc>
+				<coloridentity>U</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB01 It That Rots the Mind</name>
+			<text>Devoid (This card has no color.)
+When this creature enters, target player discards a card.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/24.png" num="20">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rat Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>1C/B</manacost>
+				<cmc>2</cmc>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CR01 Wandering Void-Thing</name>
+			<text>Devoid (This card has no color.)
+Haste
+When this creature dies, create a 1/1 colorless Wanderer creature token.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/25.png" num="25">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror Wanderer</type>
+				<maintype>Creature</maintype>
+				<manacost>C/R</manacost>
+				<cmc>1</cmc>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related>1/1 Wanderer token</related>
+		</card>
+		<card>
+			<name>CG01 Reclaimer of Nothingness</name>
+			<text>Devoid (This card has no color.)
+When this creature enters, destroy up to one target artifact or enchantment.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/26.png" num="30">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>2C/G</manacost>
+				<cmc>3</cmc>
+				<coloridentity>G</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Ideal of the Triblades</name>
+			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — Each player sacrifices a permanent and discards a card.
+II — Descend 4 — If there are four or more permanent cards in your graveyard, you gain 4 life and each opponent loses 4 life.
+III — Descend 8 — If there are eight or more permanent cards in your graveyard, you gain 4 life and each opponent loses 4 life.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/27.png" num="41">ILBTD</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>WB</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UM02 Ideal of the Starkin</name>
+			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I, II — Discard a card, then draw a card.
+III — Exile this enchantment until the end of your next turn.
+---
+Astralheft 2 — Add {U}{R}. (When this permanent enters, you may exile two cards from your graveyard to trigger the astralheft ability, or you may mill a card.)</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/28.png" num="42">ILBTD</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UM03 Ideal of the Cycliites</name>
+			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I, II — Mill a card.
+III — Destroy target nonland permanent with mana value 3 or less.
+---
+Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/29.png" num="43">ILBTD</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UM04 Ideal of the Radiites</name>
+			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — You gain 3 life.
+You may discard a card. If you do, draw a card.
+II, III — This enchantment becomes a creature with size 2/3 until end of turn.
+---
+Sunfire — Creatures you control get +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/30.png" num="44">ILBTD</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>RW</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UM05 Ideal of the Brickfolk</name>
+			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I, II, III — Until end of turn, whenever you cast a permanent spell, it enters with a foundation counter. (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/31.png" num="45">ILBTD</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>GU</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>RL01 Dreamrift of Frost</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put a Plains or Island counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/32.png" num="51">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL02 Dreamrift of Darkness</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put an Island or Swamp counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/33.png" num="52">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL07 Dreamrift of Thunder</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put an Island or Mountain counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/34.png" num="57">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL03 Dreamrift of Blood</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put an Swamp or Mountain counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/35.png" num="53">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL08 Dreamrift of Death</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put an Swamp or Forest counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/36.png" num="58">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL04 Dreamrift of Fire</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put an Mountain or Forest counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/37.png" num="54">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL06 Dreamrift of Bone</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put a Plains or Swamp counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/38.png" num="56">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL09 Dreamrift of Light</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put an Mountain or Plains counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/39.png" num="59">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL05 Dreamrift of Life</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put an Forest or Plains counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/40.png" num="55">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RL10 Dreamrift of Water</name>
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land. Put an Forest or Island counter on it.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/41.png" num="60">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Portal</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>RC03 Voidtouched Verbosity</name>
+			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — Draw a card.
+II — Add {C}.
+III — Search your library for a nonland card with mana value 0, put it onto the battlefield tapped, then shuffle.
+---
+As an additional cost to cast this spell, embellish {2C}{2C}{2C}. (While paying an embellish cost, you can tap and/or sacrifice your enchantments to help. Each one pays for {1}.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/42.png" num="8">ILBTD</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>0</manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UW01 Redream Consistency</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Ritual — three differently named cards with at least one non-white color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-white color this game.)
+Sacrifice a land: You gain 2 life.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/43.png" num="14">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UU01 Redream Ascendancy</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Ritual — three differently named cards with at least one non-blue color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-blue color this game.)
+At the beginning of each player&apos;s upkeep, that player draws a card.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/44.png" num="19">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UB01 Redream Secrecy</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Ritual — three differently named cards with at least one non-black color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-black color this game.)
+Sacrifice a land: This enchantment deals 1 damage to target player.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/45.png" num="24">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UR01 Redream Independency</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Ritual — three differently named cards with at least one non-black color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-black color this game.)
+Whenever you cast your first spell each turn, add {C}{C}.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/46.png" num="29">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>UG01 Redream Legacy</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Ritual — three differently named cards with at least one non-black color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-black color this game.)
+At the beginning of your upkeep, return target land card from your graveyard to your hand.</text>
+			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/47.png" num="34">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>MM01 The Redreaming</name>
+			<text>Elsewhere 3
+Ritual — Redream Consistency, Redream Ascendancy, Redream Secrecy, Redream Independency, Redream Legacy
+Embellish {2}: Mill a card. (While paying an embellish cost, you can tap and/or sacrifice your enchantments to help. Each one pays for {1}.)
+Embellish {15}, exile fifteen cards from your graveyard: You win the game. Activate only as a sorcery.</text>
+			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/48.png" num="35">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2/W2/U2/B2/R2/G</manacost>
+				<cmc>10</cmc>
+				<colors>WUBRG</colors>
+				<coloridentity>WUBRG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>RC04 Amorphous Change</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)
+Changeling (This card is every creature type.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/49.png" num="9">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CC01 Oddly Friendly Void-Thing</name>
+			<text>This creature enters with a +1/+1 counter on it.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/50.png" num="1">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>0</manacost>
+				<cmc>0</cmc>
+				<pt>-0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU02 Dreamseeping Thoughts</name>
+			<text>Choose one —
+• Proliferate (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)
+• Draw a card.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/51.png" num="16">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CW02 Dreamseeping Heroism</name>
+			<text>Choose one —
+• Proliferate (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)
+• Put a +1/+1 counter on target creature.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/52.png" num="11">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB02 Dreamseeping Villainy</name>
+			<text>Choose one —
+• Proliferate (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)
+• Put a -1/-1 counter on target creature.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/53.png" num="21">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CR02 Dreamseeping Emotions</name>
+			<text>Choose one —
+• Proliferate (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)
+• This spell deals 2 damage to each opponent.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/54.png" num="26">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CG02 Dreamseeping World</name>
+			<text>Choose one —
+• Proliferate (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)
+• Search your library for a basic land card, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/55.png" num="31">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RW02 Balance of Brick and Kiln</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Vigilance
+Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/56.png" num="13">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wall Giant Azra Wraith</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RU02 Balance of Earth and Moon</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+When this creature enters, draw a card.
+Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/57.png" num="18">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Reflection Wall Fractal</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RB02 Balance of Night and Three</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Menace
+Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/58.png" num="23">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Reflection Efreet Azra</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RR02 Balance of Blade and Sun</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+When this creature enters, exile the top two cards of your library. You may play one of them this turn.
+Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/59.png" num="28">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Demon Wraith Fractal</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RG02 Balance of Whimsy and Grim</name>
+			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+Flash
+Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/60.png" num="33">ILBTD</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Giant Elemental Wall Efreet</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
 			<name>MM01 The Fairytale Pact</name>
 			<text>This spell costs one mana less to cast of each color among sagas you control.
 If an ability of a saga you control would trigger, that ability triggers an additional time.
@@ -16898,9 +17974,9 @@ III — You gain 5 life.</text>
 			<name>UM02 Legend of the Lunarkin</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I, II — Draw a card.
-III — Sacrifice a creature.
+III — Sacrifice a permanent.
 ---
-Moonflow 2 (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
+Moonflow 2 (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/10.png" num="46">PLVBD</set>
 			<prop>
 				<layout>saga</layout>
@@ -16916,7 +17992,7 @@ Moonflow 2 (You may play this card from your graveyard by exiling two noncreatur
 		</card>
 		<card>
 			<name>RM02 Veptet, High Mystic</name>
-			<text>Moonflow (You may play this card from your graveyard by exiling two noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
+			<text>Moonflow (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)
 During your turns, cards in your graveyard have moonflow.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/11.png" num="41">PLVBD</set>
 			<prop>
@@ -16971,8 +18047,9 @@ III — Target permanent gains lifelink until end of turn. It deals damage equal
 		<card>
 			<name>UM04 Legend of the Solarkin</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I — This Saga gains &quot;Sunfire — This permanent deals damage to each opponent equal to the amount of unspent mana you have. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)
-II, III — Add {R} or {G}.</text>
+I, II, III — Add {R} or {G}.
+---
+Sunfire — This permanent deals damage to each opponent equal to the amount of unspent mana you have. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger this card&apos;s sunfire ability.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/14.png" num="48">PLVBD</set>
 			<prop>
 				<layout>saga</layout>
@@ -17874,7 +18951,7 @@ Surveil 1.</text>
 		<card>
 			<name>RC02 Cloned Messenger</name>
 			<text>Elsewhere 3 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Message—{V}{V} (You may copy this and cast the copy for its message cost.)</text>
+Message—{V}{V}, {1} (You may copy this and cast the copy for its message cost.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/7.png" num="8">SVE</set>
 			<prop>
 				<layout>normal</layout>
@@ -21932,7 +23009,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 		<card>
 			<name>RA01 Aeon&apos;s Bauble</name>
 			<text>This artifact enters tapped. When it enters, look at the top card of target player&apos;s library.
-{T}, Sacrifice this artifact: Draw a card.</text>
+{T}, Discard a card, Sacrifice this artifact: Surveil 2, then draw a card.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/238.png" num="276">SVE</set>
 			<prop>
 				<layout>normal</layout>
@@ -22106,8 +23183,8 @@ This land enters tapped. When it enters, you get {V}{V} (two vision counters).</
 		</card>
 		<card>
 			<name>CL11 Authorized Gateway</name>
-			<text>Authorized Gateway enters tapped.
-When Authorized Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {W}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/249.png" num="288">SVE</set>
 			<prop>
@@ -22123,8 +23200,8 @@ When Authorized Gateway enters, return a non-Portal land you control to its owne
 		</card>
 		<card>
 			<name>CL12 Optimized Gateway</name>
-			<text>Optimized Gateway enters tapped.
-When Optimized Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {U}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/250.png" num="289">SVE</set>
 			<prop>
@@ -22140,8 +23217,8 @@ When Optimized Gateway enters, return a non-Portal land you control to its owner
 		</card>
 		<card>
 			<name>CL13 Dominated Gateway</name>
-			<text>Dominated Gateway enters tapped.
-When Dominated Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {B}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/251.png" num="290">SVE</set>
 			<prop>
@@ -22157,8 +23234,8 @@ When Dominated Gateway enters, return a non-Portal land you control to its owner
 		</card>
 		<card>
 			<name>CL14 Randomized Gateway</name>
-			<text>Randomized Gateway enters tapped.
-When Randomized Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {R}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/252.png" num="291">SVE</set>
 			<prop>
@@ -22174,8 +23251,8 @@ When Randomized Gateway enters, return a non-Portal land you control to its owne
 		</card>
 		<card>
 			<name>CL15 Challenging Gateway</name>
-			<text>Challenging Gateway enters tapped.
-When Challenging Gateway enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
+			<text>This land enters tapped.
+When this land enters, return a non-Portal land you control to its owner&apos;s hand. Create a tapped token that&apos;s a copy of the returned land.
 {T}: Add {G}.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/253.png" num="292">SVE</set>
 			<prop>
