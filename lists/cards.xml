@@ -5,43 +5,43 @@
 				<name>AAE</name>
 				<longname>Amplalo at Epoch</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 			<set>
 				<name>ADD</name>
 				<longname>A Dream of Darkness</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 			<set>
 				<name>AMP</name>
 				<longname>Amplalo, Realm of the Colossi</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 			<set>
 				<name>DEM</name>
 				<longname>Deus Ex Memoriam</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 			<set>
 				<name>ILBTD</name>
 				<longname>Interludes: Between Two Dreams</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 			<set>
 				<name>PLVBD</name>
 				<longname>Preludes: The Village Before the Dream</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 			<set>
 				<name>SVE</name>
 				<longname>Solvatim Envisioned</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -1321,8 +1321,8 @@ This creature gets +2/+0 as long as you&apos;re whimsical. (You&apos;re whimsica
 		</card>
 		<card>
 			<name>CW06 Clay Cleric</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]When this creature dies, you gain 3 life.[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, you gain 1 life.[/b]]</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/10.png" num="15">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1376,8 +1376,8 @@ When this creature enters, draw a card.</text>
 		</card>
 		<card>
 			<name>CW09 Stone Ressurector</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]When this creature dies, return target creature with less mana value than this creature&apos;s power from your graveyard to the battlefield.[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, if it&apos;s your turn, target creature gets +1/+1 until end of turn.[/b]]</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/13.png" num="18">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1534,8 +1534,8 @@ Whenever you attack with one or more creatures, remove that many -1/-1 counters 
 		</card>
 		<card>
 			<name>RW02 Bethela the Builder</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature becomes tapped, return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped.[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/22.png" num="28">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1709,8 +1709,8 @@ During each player&apos;s turn, that player may play cards they don&apos;t own e
 		</card>
 		<card>
 			<name>UW06 Mason-Doctor</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Lifelink[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, you gain 2 life.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/32.png" num="39">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1721,7 +1721,7 @@ During each player&apos;s turn, that player may play cards they don&apos;t own e
 				<cmc>5</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>3/3</pt>
+				<pt>3/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1800,15 +1800,15 @@ Equip {2}{W}</text>
 		<card>
 			<name>UW11 Foundational Virtue</name>
 			<text>Enchant creature
-Enchanted creature has &quot;Whenever this creature deals combat damage to a player, create a 1/1 colorless Laborer creature token.&quot;. This text is in square brackets ([]) as long as enchanted creature has foundation. (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+Enchanted creature has &quot;Whenever this permanent becomes tapped, create a 1/1 colorless Laborer creature token.&quot;. This text is in square brackets ([]) as long as enchanted creature has foundation. (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/37.png" num="44">ADD</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Enchantment — Aura</type>
 				<maintype>Enchantment</maintype>
-				<manacost>W</manacost>
-				<cmc>1</cmc>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 			</prop>
@@ -1927,8 +1927,8 @@ When this creature dies, draw a card.</text>
 		</card>
 		<card>
 			<name>CU08 Sturdy Platformite</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature attacks, it gets +1/+1 until end of turn.[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, if it&apos;s your turn, target creature gets +1/+1 until end of turn.[/b]]</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/44.png" num="53">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2063,8 +2063,8 @@ Target creature you control gets +0/+3 and gains reach until end of turn. If thi
 		</card>
 		<card>
 			<name>MU02 Omniscient Builder</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Spells you cast cost {X} less to cast, where X is this creature&apos;s power.[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Spells you cast cost {1} less to cast, as long as this permanent is tapped.[/b]]</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/52.png" num="62">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2081,8 +2081,8 @@ Target creature you control gets +0/+3 and gains reach until end of turn. If thi
 		</card>
 		<card>
 			<name>RU01 Braxtus the Breaker</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[2[b]U, Sacrifice this creature: Draw cards equal to its power.[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[2[b]U, Sacrifice this permanent: Draw a card.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/53.png" num="63">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2093,7 +2093,7 @@ Target creature you control gets +0/+3 and gains reach until end of turn. If thi
 				<cmc>2</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>1/1</pt>
+				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -2186,8 +2186,8 @@ Wander twice. (Reveal the top card of your library. If it&apos;s a land, put a W
 		</card>
 		<card>
 			<name>UU03 Hovering Platformite</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Flying[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, target creature gains flying until end of turn.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/59.png" num="72">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -2329,9 +2329,9 @@ Moonflow (You may play this card from your graveyard by exiling four noncreature
 		</card>
 		<card>
 			<name>UU11 Foundational Curiosity</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
 Enchant creature
-[[b]Whenever this creature or enchanted creature deals combat damage to a player, draw a card.[/b]]</text>
+[[b]Whenever this permanent or enchanted creature becomes tapped, draw a card.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/67.png" num="80">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3271,8 +3271,8 @@ This spell deals 3 damage to any target.</text>
 		</card>
 		<card>
 			<name>UR01 Running Stones</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Haste[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, it deals 1 damage to each opponent.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/121.png" num="143">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -3283,7 +3283,7 @@ This spell deals 3 damage to any target.</text>
 				<cmc>2</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>0/1</pt>
+				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -4107,8 +4107,8 @@ Creatures you control get +3/+3 until end of turn.</text>
 		<card>
 			<name>CZ01 Walking Stones</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Vigilance[/b]]</text>
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]At the beginning of your end step, untap this creature.[/b]]</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/169.png" num="222">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4218,7 +4218,7 @@ Formidable — When this creature dies, if creatures you control have total powe
 		</card>
 		<card>
 			<name>RM01 Lord of the Foundation</name>
-			<text>Other Walls you control have Foundation. (When they enter, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on those cards. This stacks, including the abilities.)</text>
+			<text>Other Walls you control have Foundation. (When they enter, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card. Multiple instances stack.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/175.png" num="202">ADD</set>
 			<prop>
 				<layout>normal</layout>
@@ -4384,7 +4384,7 @@ You gain X life and draw X cards.</text>
 		</card>
 		<card>
 			<name>UM01 Brickfolk Kinmage</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
 [[b]{W}{U}, {T}, Discard a Wall card: Counter target spell unless its controller pays {1}.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/185.png" num="212">ADD</set>
 			<prop>
@@ -4475,7 +4475,7 @@ RG, {T}, Discard an Elemental card: Add RRGG. Mill four cards.</text>
 		<card>
 			<name>UM06 Brickfolk Charm</name>
 			<text>Choose one —
-• Until end of turn, target creature with foundation gains &quot;[[b]Whenever this creature deals combat damage to player this turn, you gain 1 life and draw a card.[/b]]&quot;
+• Until end of turn, target creature with foundation gains &quot;[[b]Whenever this permanent becomes tapped, you gain 1 life and draw a card.[/b]]&quot;
 • Exile target creature you control, then return it to the battlefield tapped under its owner&apos;s control.
 • Return to the battlefield tapped target creature card in your graveyard that was put there this turn from the battlefield.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/190.png" num="217">ADD</set>
@@ -4661,7 +4661,7 @@ Moonflow (You may play this card from your graveyard by exiling four noncreature
 		</card>
 		<card>
 			<name>ML01 The Grand Foundation</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
 [[b]This permanent enters tapped.[/b]]
 {T}: Add {W} or {U}.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/201.png" num="233">ADD</set>
@@ -5309,8 +5309,8 @@ Flying
 		<card>
 			<name>CU04 Brickfolk Surveyor</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature attacks, surveil 1.[/b]] (To surveil 1, look at the top card of your library. You may put it into your graveyard.)
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, surveil 1.[/b]] (To surveil 1, look at the top card of your library. You may put it into your graveyard.)
 ---
 (Back): Brickfolk Delusionist</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/238_front.png" num="49a">ADD</set>
@@ -5331,8 +5331,8 @@ Foundation (When this enters, if you don&apos;t control a Building, create a 0/0
 		<card>
 			<name>Brickfolk Delusionist</name>
 			<text>Grimbound (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater. This is bound in all zones.)
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature attacks, mill two cards.[/b]]
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this creature becomes tapped, mill two cards.[/b]]
 ---
 (Front): CU04 Brickfolk Surveyor</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/238_back.png" num="49b">ADD</set>
@@ -5768,8 +5768,8 @@ Target creature you control fights target creature you don&apos;t control.
 		<card>
 			<name>CM01 Hero of Brick</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature deals combat damage to a player, you gain 3 life and scry 1.[/b]]
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, you gain 3 life and scry 1.[/b]]
 ---
 (Back): Villain of Brick</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/259_front.png" num="190a">ADD</set>
@@ -5790,8 +5790,8 @@ Foundation (When this enters, if you don&apos;t control a Building, create a 0/0
 		<card>
 			<name>Villain of Brick</name>
 			<text>Grimbound (You&apos;re grim if the last non-bound spell you&apos;ve cast was mana value 4 or greater. This is bound in all zones.)
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature deals combat damage to a player, you gain 1 life and draw a card.[/b]]
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, you gain 1 life and draw a card.[/b]]
 ---
 (Front): CM01 Hero of Brick</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/259_back.png" num="190b">ADD</set>
@@ -16818,8 +16818,8 @@ You may play cards with moonflow from the top of your library as if it was your 
 		</card>
 		<card>
 			<name>RM05 Geran, Worldshifted Mason</name>
-			<text>Whenever a Building you control attacks, at the beginning of your next main phase, activate an amount of mana abilities from among lands you control without paying their costs equal to that Building&apos;s power.
-Lands you control have foundation. (When they enter, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+			<text>Whenever a Building you control becomes tapped, at the beginning of your next main phase, activate an amount of mana abilities from among lands you control without paying their costs equal to the number of permanents you control with foundation.
+Lands you control have foundation. (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/5.png" num="40">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -16902,8 +16902,8 @@ Cycling {3} ({3}, Discard this card: Draw a card.)</text>
 		<card>
 			<name>UZ01 Crumbling Void</name>
 			<text>Devoid (This card has no color.)
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature attacks, put a -1/-1 counter on it at end of combat.[/b]]</text>
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this creature becomes tapped, put a -1/-1 counter on it at end of phase. Then if it has more -1/-1 counters on it than its mana value, sacrifice it.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/10.png" num="46">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -17272,7 +17272,9 @@ Sunfire — Creatures you control get +1/+1 until end of turn. (Exile a creature
 		<card>
 			<name>UM05 Ideal of the Brickfolk</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I, II, III — Until end of turn, whenever you cast a permanent spell, it enters with a foundation counter. (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+I, II, III — This permanent gains &quot;[[b]Whenever this permanent becomes tapped, add {C}.[/b]]&quot;
+---
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/31.png" num="45">ILBTD</set>
 			<prop>
 				<layout>saga</layout>
@@ -17577,7 +17579,7 @@ Embellish {15}, exile fifteen cards from your graveyard: You win the game. Activ
 		<card>
 			<name>RC04 Amorphous Change</name>
 			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)
 Changeling (This card is every creature type.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/49.png" num="9">ILBTD</set>
 			<prop>
@@ -17602,7 +17604,7 @@ Changeling (This card is every creature type.)</text>
 				<maintype>Creature</maintype>
 				<manacost>0</manacost>
 				<cmc>0</cmc>
-				<pt>-0/0</pt>
+				<pt>-1/0</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -17700,7 +17702,7 @@ Changeling (This card is every creature type.)</text>
 			<name>RW02 Balance of Brick and Kiln</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Vigilance
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/56.png" num="13">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -17719,7 +17721,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 			<name>RU02 Balance of Earth and Moon</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 When this creature enters, draw a card.
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/57.png" num="18">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -17738,7 +17740,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 			<name>RB02 Balance of Night and Three</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Menace
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/58.png" num="23">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -17757,7 +17759,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 			<name>RR02 Balance of Blade and Sun</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 When this creature enters, exile the top two cards of your library. You may play one of them this turn.
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/59.png" num="28">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -17775,8 +17777,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 		<card>
 			<name>RG02 Balance of Whimsy and Grim</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Flash
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/60.png" num="33">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -17787,7 +17788,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 				<cmc>2</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>2/2</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -17880,10 +17881,10 @@ III — Destroy target nonbasic land. Its controller may search their library fo
 		<card>
 			<name>UM01 Legend of the Brickfolk</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I, II — This enchantment gains foundation. (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card. Multiple instances stack.)
-III — Put a +1/+1 counter on a Building you control.
+I, II — This enchantment gains &quot;[[b]Whenever this permanent becomes tapped, you gain 1 life.[/b]]&quot;
+III — You may exile two cards from your graveyard. If you do, draw a card.
 ---
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/5.png" num="45">PLVBD</set>
 			<prop>
 				<layout>saga</layout>
@@ -17954,8 +17955,8 @@ III — You gain 5 life.</text>
 		</card>
 		<card>
 			<name>RM01 Geran, Mason Guildmaster</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature becomes tapped, put a foundation counter on it.[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, put a foundation counter on it.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/9.png" num="40">PLVBD</set>
 			<prop>
 				<layout>normal</layout>
@@ -18000,11 +18001,11 @@ During your turns, cards in your graveyard have moonflow.</text>
 				<side>front</side>
 				<type>Legendary Creature — Human Mystic</type>
 				<maintype>Creature</maintype>
-				<manacost>1UB</manacost>
-				<cmc>3</cmc>
+				<manacost>3UB</manacost>
+				<cmc>5</cmc>
 				<colors>UB</colors>
 				<coloridentity>UB</coloridentity>
-				<pt>3/3</pt>
+				<pt>5/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>

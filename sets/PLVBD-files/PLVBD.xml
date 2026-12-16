@@ -6,7 +6,7 @@
 				<name>PLVBD</name>
 				<longname>Preludes: The Village Before the Dream</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -99,10 +99,10 @@ III — Destroy target nonbasic land. Its controller may search their library fo
 		<card>
 			<name>UM01 Legend of the Brickfolk</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I, II — This enchantment gains foundation. (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card. Multiple instances stack.)
-III — Put a +1/+1 counter on a Building you control.
+I, II — This enchantment gains &quot;[[b]Whenever this permanent becomes tapped, you gain 1 life.[/b]]&quot;
+III — You may exile two cards from your graveyard. If you do, draw a card.
 ---
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/5.png" num="45">PLVBD</set>
 			<prop>
 				<layout>saga</layout>
@@ -173,8 +173,8 @@ III — You gain 5 life.</text>
 		</card>
 		<card>
 			<name>RM01 Geran, Mason Guildmaster</name>
-			<text>Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature becomes tapped, put a foundation counter on it.[/b]]</text>
+			<text>Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this permanent becomes tapped, put a foundation counter on it.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/9.png" num="40">PLVBD</set>
 			<prop>
 				<layout>normal</layout>
@@ -219,11 +219,11 @@ During your turns, cards in your graveyard have moonflow.</text>
 				<side>front</side>
 				<type>Legendary Creature — Human Mystic</type>
 				<maintype>Creature</maintype>
-				<manacost>1UB</manacost>
-				<cmc>3</cmc>
+				<manacost>3UB</manacost>
+				<cmc>5</cmc>
 				<colors>UB</colors>
 				<coloridentity>UB</coloridentity>
-				<pt>3/3</pt>
+				<pt>5/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>

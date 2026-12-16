@@ -1,4 +1,39 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+
+
+UM01 Legend of the Brickfolk
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — This enchantment gains foundation. [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card. Multiple instances stack.)[/i]
+III — Put a +1/+1 counter on a Building you control.
+---
+Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — This enchantment gains “[[b]Whenever this permanent becomes tapped, you gain 1 life.[/b]]”
+III — You may exile two cards from your graveyard. If you do, draw a card.
+---
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — This enchantment gains foundation. [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card. Multiple instances stack.)[/i]
+III — Put a +1/+1 counter on a Building you control.
+---
+Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — This enchantment gains “[[b]Whenever this permanent becomes tapped, you gain 1 life.[/b]]”
+III — You may exile two cards from your graveyard. If you do, draw a card.
+---
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+
+RM01 Geran, Mason Guildmaster
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this creature becomes tapped, put a foundation counter on it.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, put a foundation counter on it.[/b]]
+
+RM02 Veptet, High Mystic
+cost: {1}{U}{B} => {3}{U}{B}
+pt: 3/3 => 5/3
+
+
+VERSION 4 CHANGELOG
 ====================
 
 

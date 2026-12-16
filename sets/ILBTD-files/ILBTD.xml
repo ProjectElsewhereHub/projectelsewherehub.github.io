@@ -6,7 +6,7 @@
 				<name>ILBTD</name>
 				<longname>Interludes: Between Two Dreams</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-16</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -107,8 +107,8 @@ You may play cards with moonflow from the top of your library as if it was your 
 		</card>
 		<card>
 			<name>RM05 Geran, Worldshifted Mason</name>
-			<text>Whenever a Building you control attacks, at the beginning of your next main phase, activate an amount of mana abilities from among lands you control without paying their costs equal to that Building&apos;s power.
-Lands you control have foundation. (When they enter, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+			<text>Whenever a Building you control becomes tapped, at the beginning of your next main phase, activate an amount of mana abilities from among lands you control without paying their costs equal to the number of permanents you control with foundation.
+Lands you control have foundation. (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/5.png" num="40">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -191,8 +191,8 @@ Cycling {3} ({3}, Discard this card: Draw a card.)</text>
 		<card>
 			<name>UZ01 Crumbling Void</name>
 			<text>Devoid (This card has no color.)
-Foundation (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)
-[[b]Whenever this creature attacks, put a -1/-1 counter on it at end of combat.[/b]]</text>
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
+[[b]Whenever this creature becomes tapped, put a -1/-1 counter on it at end of phase. Then if it has more -1/-1 counters on it than its mana value, sacrifice it.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/10.png" num="46">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -561,7 +561,9 @@ Sunfire — Creatures you control get +1/+1 until end of turn. (Exile a creature
 		<card>
 			<name>UM05 Ideal of the Brickfolk</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I, II, III — Until end of turn, whenever you cast a permanent spell, it enters with a foundation counter. (When this enters, if you don&apos;t control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)</text>
+I, II, III — This permanent gains &quot;[[b]Whenever this permanent becomes tapped, add {C}.[/b]]&quot;
+---
+Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/31.png" num="45">ILBTD</set>
 			<prop>
 				<layout>saga</layout>
@@ -866,7 +868,7 @@ Embellish {15}, exile fifteen cards from your graveyard: You win the game. Activ
 		<card>
 			<name>RC04 Amorphous Change</name>
 			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)
 Changeling (This card is every creature type.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/49.png" num="9">ILBTD</set>
 			<prop>
@@ -891,7 +893,7 @@ Changeling (This card is every creature type.)</text>
 				<maintype>Creature</maintype>
 				<manacost>0</manacost>
 				<cmc>0</cmc>
-				<pt>-0/0</pt>
+				<pt>-1/0</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -989,7 +991,7 @@ Changeling (This card is every creature type.)</text>
 			<name>RW02 Balance of Brick and Kiln</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Vigilance
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/56.png" num="13">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1008,7 +1010,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 			<name>RU02 Balance of Earth and Moon</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 When this creature enters, draw a card.
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/57.png" num="18">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1027,7 +1029,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 			<name>RB02 Balance of Night and Three</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 Menace
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/58.png" num="23">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1046,7 +1048,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 			<name>RR02 Balance of Blade and Sun</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
 When this creature enters, exile the top two cards of your library. You may play one of them this turn.
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/59.png" num="28">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1064,8 +1066,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 		<card>
 			<name>RG02 Balance of Whimsy and Grim</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Flash
-Supplant (You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)</text>
+Supplant (You may play this card from your elsewhere by discarding a card that shares a subtype with it.)</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/60.png" num="33">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -1076,7 +1077,7 @@ Supplant (You may cast this spell from your elsewhere by discarding a card that 
 				<cmc>2</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>2/2</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>

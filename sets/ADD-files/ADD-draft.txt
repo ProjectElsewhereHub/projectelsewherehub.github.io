@@ -373,7 +373,7 @@
 		{
 			"name": "UW11 Foundational Virtue",
 			"rarity": "uncommon",
-			"mana_cost": "{W}",
+			"mana_cost": "{2}{W}",
 			"type": "Enchantment — Aura",
 			"collector_number": "44",
 			"image_uris": {

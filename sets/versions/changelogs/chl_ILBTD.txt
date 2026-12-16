@@ -1,4 +1,79 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+
+
+RM05 Geran, Worldshifted Mason
+rules_text: Whenever a Building you control attacks, at the beginning of your next main phase, activate an amount of mana abilities from among lands you control without paying their costs equal to that Building's power.
+Lands you control have foundation. [i](When they enter, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i] => Whenever a Building you control becomes tapped, at the beginning of your next main phase, activate an amount of mana abilities from among lands you control without paying their costs equal to the number of permanents you control with foundation.
+Lands you control have foundation. [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+
+UZ01 Crumbling Void
+rules_text: Devoid [i](This card has no color.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this creature attacks, put a -1/-1 counter on it at end of combat.[/b]] => Devoid [i](This card has no color.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this creature becomes tapped, put a -1/-1 counter on it at end of phase. Then if it has more -1/-1 counters on it than its mana value, sacrifice it.[/b]]
+
+UM05 Ideal of the Brickfolk
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II, III — Until end of turn, whenever you cast a permanent spell, it enters with a foundation counter. [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II, III — This permanent gains “[[b]Whenever this permanent becomes tapped, add {C}.[/b]]”
+---
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II, III — Until end of turn, whenever you cast a permanent spell, it enters with a foundation counter. [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II, III — This permanent gains “[[b]Whenever this permanent becomes tapped, add {C}.[/b]]”
+---
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+
+RC04 Amorphous Change
+rules_text: Elsewhere 2 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Supplant [i](You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)[/i]
+Changeling [i](This card is every creature type.)[/i] => Elsewhere 2 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Supplant [i](You may play this card from your elsewhere by discarding a card that shares a subtype with it.)[/i]
+Changeling [i](This card is every creature type.)[/i]
+
+CC01 Oddly Friendly Void-Thing
+pt: -0/0 => -1/0
+
+RW02 Balance of Brick and Kiln
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Vigilance
+Supplant [i](You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)[/i] => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Vigilance
+Supplant [i](You may play this card from your elsewhere by discarding a card that shares a subtype with it.)[/i]
+
+RU02 Balance of Earth and Moon
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+When this creature enters, draw a card.
+Supplant [i](You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)[/i] => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+When this creature enters, draw a card.
+Supplant [i](You may play this card from your elsewhere by discarding a card that shares a subtype with it.)[/i]
+
+RB02 Balance of Night and Three
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Menace
+Supplant [i](You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)[/i] => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Menace
+Supplant [i](You may play this card from your elsewhere by discarding a card that shares a subtype with it.)[/i]
+
+RR02 Balance of Blade and Sun
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+When this creature enters, exile the top two cards of your library. You may play one of them this turn.
+Supplant [i](You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)[/i] => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+When this creature enters, exile the top two cards of your library. You may play one of them this turn.
+Supplant [i](You may play this card from your elsewhere by discarding a card that shares a subtype with it.)[/i]
+
+RG02 Balance of Whimsy and Grim
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Flash
+Supplant [i](You may cast this spell from your elsewhere by discarding a card that shares a subtype with it.)[/i] => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Supplant [i](You may play this card from your elsewhere by discarding a card that shares a subtype with it.)[/i]
+pt: 2/2 => 3/3
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

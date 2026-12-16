@@ -1,4 +1,116 @@
-﻿VERSION 26 CHANGELOG
+﻿VERSION 27 CHANGELOG
+====================
+
+
+
+CW06 Clay Cleric
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]When this creature dies, you gain 3 life.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, you gain 1 life.[/b]]
+
+CW09 Stone Ressurector
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]When this creature dies, return target creature with less mana value than this creature's power from your graveyard to the battlefield.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, if it's your turn, target creature gets +1/+1 until end of turn.[/b]]
+
+RW02 Bethela the Builder
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this creature becomes tapped, return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped.[/b]]
+
+UW06 Mason-Doctor
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Lifelink[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, you gain 2 life.[/b]]
+pt: 3/3 => 3/5
+
+UW11 Foundational Virtue
+cost: {W} => {2}{W}
+rules_text: Enchant creature
+Enchanted creature has “Whenever this creature deals combat damage to a player, create a 1/1 colorless Laborer creature token.”. This text is in square brackets [i]([])[/i] as long as enchanted creature has foundation. [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i] => Enchant creature
+Enchanted creature has “Whenever this permanent becomes tapped, create a 1/1 colorless Laborer creature token.”. This text is in square brackets [i]([])[/i] as long as enchanted creature has foundation. [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+
+CU08 Sturdy Platformite
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this creature attacks, it gets +1/+1 until end of turn.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, if it's your turn, target creature gets +1/+1 until end of turn.[/b]]
+
+MU02 Omniscient Builder
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Spells you cast cost {X} less to cast, where X is this creature's power.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Spells you cast cost {1} less to cast, as long as this permanent is tapped.[/b]]
+
+RU01 Braxtus the Breaker
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[2[b]U, Sacrifice this creature: Draw cards equal to its power.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[2[b]U, Sacrifice this permanent: Draw a card.[/b]]
+pt: 1/1 => 1/2
+
+UU03 Hovering Platformite
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Flying[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, target creature gains flying until end of turn.[/b]]
+
+UU11 Foundational Curiosity
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+Enchant creature
+[[b]Whenever this creature or enchanted creature deals combat damage to a player, draw a card.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+Enchant creature
+[[b]Whenever this permanent or enchanted creature becomes tapped, draw a card.[/b]]
+
+UR01 Running Stones
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Haste[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, it deals 1 damage to each opponent.[/b]]
+pt: 0/1 => 1/1
+
+CZ01 Walking Stones
+rules_text: Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Vigilance[/b]] => Elsewhere 1 [i](This card can start in your elsewhere. An elsewhere's starting value can't exceed 10.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]At the beginning of your end step, untap this creature.[/b]]
+
+RM01 Lord of the Foundation
+rules_text: Other Walls you control have Foundation. [i](When they enter, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on those cards. This stacks, including the abilities.)[/i] => Other Walls you control have Foundation. [i](When they enter, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card. Multiple instances stack.)[/i]
+
+UM01 Brickfolk Kinmage
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]{W}{U}, {T}, Discard a Wall card: Counter target spell unless its controller pays {1}.[/b]] => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]{W}{U}, {T}, Discard a Wall card: Counter target spell unless its controller pays {1}.[/b]]
+
+UM06 Brickfolk Charm
+rules_text: Choose one —
+• Until end of turn, target creature with foundation gains “[[b]Whenever this creature deals combat damage to player this turn, you gain 1 life and draw a card.[/b]]”
+• Exile target creature you control, then return it to the battlefield tapped under its owner's control.
+• Return to the battlefield tapped target creature card in your graveyard that was put there this turn from the battlefield. => Choose one —
+• Until end of turn, target creature with foundation gains “[[b]Whenever this permanent becomes tapped, you gain 1 life and draw a card.[/b]]”
+• Exile target creature you control, then return it to the battlefield tapped under its owner's control.
+• Return to the battlefield tapped target creature card in your graveyard that was put there this turn from the battlefield.
+
+ML01 The Grand Foundation
+rules_text: Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]This permanent enters tapped.[/b]]
+{T}: Add {W} or {U}. => Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]This permanent enters tapped.[/b]]
+{T}: Add {W} or {U}.
+
+CU04 Brickfolk Surveyor
+rules_text: Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this creature attacks, surveil 1.[/b]] [i](To surveil 1, look at the top card of your library. You may put it into your graveyard.)[/i] => Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, surveil 1.[/b]] [i](To surveil 1, look at the top card of your library. You may put it into your graveyard.)[/i]
+
+CM01 Hero of Brick
+rules_text: Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a 0/0 Building artifact creature token. Buildings you control get +1/+1 and have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this creature deals combat damage to a player, you gain 3 life and scry 1.[/b]] => Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, you gain 3 life and scry 1.[/b]]
+
+
+VERSION 26 CHANGELOG
 ====================
 
 
