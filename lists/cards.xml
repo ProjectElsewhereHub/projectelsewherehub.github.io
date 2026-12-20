@@ -5,43 +5,49 @@
 				<name>AAE</name>
 				<longname>Amplalo at Epoch</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 			<set>
 				<name>ADD</name>
 				<longname>A Dream of Darkness</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 			<set>
 				<name>AMP</name>
 				<longname>Amplalo, Realm of the Colossi</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 			<set>
 				<name>DEM</name>
 				<longname>Deus Ex Memoriam</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
+			</set>
+			<set>
+				<name>EHC</name>
+				<longname>Elsewhere Hotfix Core</longname>
+				<settype>Custom</settype>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 			<set>
 				<name>ILBTD</name>
 				<longname>Interludes: Between Two Dreams</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 			<set>
 				<name>PLVBD</name>
 				<longname>Preludes: The Village Before the Dream</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 			<set>
 				<name>SVE</name>
 				<longname>Solvatim Envisioned</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -5310,7 +5316,7 @@ Flying
 			<name>CU04 Brickfolk Surveyor</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
 Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
-[[b]Whenever this permanent becomes tapped, surveil 1.[/b]] (To surveil 1, look at the top card of your library. You may put it into your graveyard.)
+[[b]Whenever this permanent becomes tapped, surveil 1.[/b]]
 ---
 (Back): Brickfolk Delusionist</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/238_front.png" num="49a">ADD</set>
@@ -5728,7 +5734,7 @@ When this creature dies, mill three cards.
 		<card>
 			<name>CG11 Whom to Pray</name>
 			<text>Whimsybound (You&apos;re whimsical if the last non-bound spell you&apos;ve cast was mana value 3 or less. This is bound in all zones.)
-You gain 2 life. Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
+You gain 2 life. Surveil 2.
 ---
 (Back): Whom to Prey</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/ADD-files/img/257_front.png" num="164a">ADD</set>
@@ -12258,7 +12264,7 @@ As long as this creature is invested by a God-Shard, whenever it deals combat da
 		<card>
 			<name>UM10 Exertion Seeker</name>
 			<text>Whenever a creature you control becomes tapped, choose one —
-• Surveil 1. (To surveil 1, look at the top card of your library. You may put it into your graveyard.)
+• Surveil 1.
 • You gain 1 life.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/DEM-files/img/8.png" num="208">DEM</set>
 			<prop>
@@ -14439,7 +14445,7 @@ This land enters tapped. When it enters, create a Prayer token. (It&apos;s an en
 		</card>
 		<card>
 			<name>CG10 Seek Solutions</name>
-			<text>Surveil 3, then reveal the top card of your library. If its a creature or land card, put it into your hand. (To surveil 3, look at the top three cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
+			<text>Surveil 3, then reveal the top card of your library. If its a creature or land card, put it into your hand.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/DEM-files/img/130.png" num="163">DEM</set>
 			<prop>
 				<layout>normal</layout>
@@ -15156,7 +15162,7 @@ Draw a card.</text>
 		<card>
 			<name>UU08 Negative Countermagic</name>
 			<text>This spell costs {1}{U} less to cast if it targets a nonpermanent spell.
-Counter target spell. Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+Counter target spell. Surveil 1.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/DEM-files/img/171.png" num="83">DEM</set>
 			<prop>
 				<layout>normal</layout>
@@ -16025,7 +16031,7 @@ This card can&apos;t start in your deck.</text>
 		<card>
 			<name>RB04 Lightform of Domination</name>
 			<text>(This spell gains effects based on the sources and colors of mana spent to cast it.)
-{U} — Surveil X. (Look at the top X cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
+{U} — Surveil X.
 {R} — Each player discards X cards, then draws X cards.
 {G}{W} — Return a permanent card with mana value 5 or less from your graveyard to the battlefield.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/DEM-files/img/220.png" num="104">DEM</set>
@@ -16722,6 +16728,291 @@ When this creature dies, destroy all creatures.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
+			<name>RW01 Force of Erasure</name>
+			<text>You may discard a white card or exile two white cards from your graveyard rather than pay this spell&apos;s mana cost.
+Destroy all creatures.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/0.png" num="1">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RG01 Force of Desolation</name>
+			<text>You may discard a green card or exile two green cards from your graveyard rather than pay this spell&apos;s mana cost.
+Choose target nonland permanent.
+If the chosen permanent isn&apos;t a creature, it becomes a creature with power and toughness equal to its mana value until end of turn.
+Target creature you control fights the chosen permanent.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/1.png" num="5">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RU01 Force of Control</name>
+			<text>You may discard a blue card or exile two blue cards from your graveyard rather than pay this spell&apos;s mana cost.
+Counter noncreature spell. If it was an instant or sorcery, copy it.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/2.png" num="2">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RB01 Force of Power</name>
+			<text>You may discard a black card or exile two black cards from your graveyard rather than pay this spell&apos;s mana cost.
+Destroy target creature.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/3.png" num="3">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RR01 Force of Greed</name>
+			<text>You may discard a red card or exile two red cards from your graveyard rather than pay this spell&apos;s mana cost.
+This spell deals 3 damage to any target. Create a tapped Treasure token.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/4.png" num="4">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related>Treasure token</related>
+		</card>
+		<card>
+			<name>Treasure token EHC</name>
+			<text>{T}, Sacrifice this token: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/5.png" num="1">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Treasure</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>RM01 Arriving Frost</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a white card and a blue card from your hand.
+Counter target spell unless its controller pays {3}.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/6.png" num="6">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM06 Arriving Bone</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a white card and a black card from your hand.
+Exile target creature.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/7.png" num="11">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>WB</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM02 Arriving Darkness</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a blue card and a black card from your hand.
+Exile target card from a graveyard. Search its owner&apos;s library for up to three cards with the same name and exile them. Then that player shuffles.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/8.png" num="7">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>UB</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM07 Arriving Thunder</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a blue card and a red card from your hand.
+Choose one —
+• Change the targets of target spell.
+• Copy target spell.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/9.png" num="12">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM03 Arriving Blood</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a black card and a red card from your hand.
+Each player discards two cards. You draw two cards.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/10.png" num="8">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM08 Arriving Death</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a black card and a green card from your hand.
+Destroy target permanent. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/11.png" num="13">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM04 Arriving Fire</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a red card and a green card from your hand.
+Target creature you control fights target creature you don&apos;t control.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/12.png" num="9">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>RG</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM09 Arriving Light</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a red card and a white card from your hand.
+This spell deals 3 damage to any target. You gain 2 life.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/13.png" num="14">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>RW</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM05 Arriving Light</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a green card and a white card from your hand.
+You and creatures you control gain hexproof until end of turn.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/14.png" num="10">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RM10 Arriving Light</name>
+			<text>Elsewhere 2 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
+You may cast this spell from your elsewhere without paying its mana cost by revealing a green card and a blue card from your hand.
+Counter target activated or triggered ability.</text>
+			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/EHC-files/img/15.png" num="15">EHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>GU</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
 			<name>RC01 The Wanderer Takes Flight</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Draw a card.
@@ -16903,7 +17194,7 @@ Cycling {3} ({3}, Discard this card: Draw a card.)</text>
 			<name>UZ01 Crumbling Void</name>
 			<text>Devoid (This card has no color.)
 Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
-[[b]Whenever this creature becomes tapped, put a -1/-1 counter on it at end of phase. Then if it has more -1/-1 counters on it than its mana value, sacrifice it.[/b]]</text>
+[[b]Whenever this creature becomes tapped, put a stun counter on it.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/10.png" num="46">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -16913,7 +17204,7 @@ Foundation (When this enters, if you don&apos;t control a Building, create a Bui
 				<manacost>C/WC/U</manacost>
 				<cmc>2</cmc>
 				<coloridentity>WU</coloridentity>
-				<pt>2/3</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -16989,7 +17280,7 @@ Formidable — At the beginning of your end step, if creatures you control have 
 		<card>
 			<name>MC01 The New Dreamfated</name>
 			<text>If this creature&apos;s power is negative, it assigns combat damage as though his power were positive.
-Whenever this creature attacks, put a -1/-1 counter on it.
+Whenever this creature attacks or blocks, put a -1/-1 counter on it.
 When this creature dies, if its toughness was 0, draw two cards.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/15.png" num="3">ILBTD</set>
 			<prop>
@@ -16999,7 +17290,7 @@ When this creature dies, if its toughness was 0, draw two cards.</text>
 				<maintype>Creature</maintype>
 				<manacost>2</manacost>
 				<cmc>2</cmc>
-				<pt>0/7</pt>
+				<pt>0/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -17192,7 +17483,7 @@ When this creature enters, destroy up to one target artifact or enchantment.</te
 		<card>
 			<name>UM01 Ideal of the Triblades</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I — Each player sacrifices a permanent and discards a card.
+I — Each player sacrifices a nonland permanent and discards a card.
 II — Descend 4 — If there are four or more permanent cards in your graveyard, you gain 4 life and each opponent loses 4 life.
 III — Descend 8 — If there are eight or more permanent cards in your graveyard, you gain 4 life and each opponent loses 4 life.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/27.png" num="41">ILBTD</set>
@@ -17251,9 +17542,9 @@ Moonflow (You may play this card from your graveyard by exiling four noncreature
 		<card>
 			<name>UM04 Ideal of the Radiites</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I — You gain 3 life.
-You may discard a card. If you do, draw a card.
-II, III — This enchantment becomes a creature with size 2/3 until end of turn.
+I — You may discard a card. If you do, draw a card.
+II — This enchantment becomes a creature with size 2/3 until end of turn.
+III — You gain 3 life.
 ---
 Sunfire — Creatures you control get +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/30.png" num="44">ILBTD</set>
@@ -17272,7 +17563,8 @@ Sunfire — Creatures you control get +1/+1 until end of turn. (Exile a creature
 		<card>
 			<name>UM05 Ideal of the Brickfolk</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I, II, III — This permanent gains &quot;[[b]Whenever this permanent becomes tapped, add {C}.[/b]]&quot;
+I, II — This permanent gains &quot;[[b]Whenever this permanent becomes tapped, add {C}.[/b]]&quot;
+III — Draw a card.
 ---
 Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/31.png" num="45">ILBTD</set>
@@ -17524,8 +17816,8 @@ Sacrifice a land: This enchantment deals 1 damage to target player.</text>
 		<card>
 			<name>UR01 Redream Independency</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Ritual — three differently named cards with at least one non-black color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-black color this game.)
-Whenever you cast your first spell each turn, add {C}{C}.</text>
+Ritual — three differently named cards with at least one non-red color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-red color this game.)
+Whenever you cast your first spell each turn, add {C}.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/46.png" num="29">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -17542,7 +17834,7 @@ Whenever you cast your first spell each turn, add {C}{C}.</text>
 		<card>
 			<name>UG01 Redream Legacy</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Ritual — three differently named cards with at least one non-black color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-black color this game.)
+Ritual — three differently named cards with at least one non-green color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-green color this game.)
 At the beginning of your upkeep, return target land card from your graveyard to your hand.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/47.png" num="34">ILBTD</set>
 			<prop>
@@ -17975,7 +18267,7 @@ III — You gain 5 life.</text>
 			<name>UM02 Legend of the Lunarkin</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I, II — Draw a card.
-III — Sacrifice a permanent.
+III — Sacrifice another permanent.
 ---
 Moonflow 2 (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/10.png" num="46">PLVBD</set>
@@ -20091,8 +20383,10 @@ Draw a card.</text>
 		</card>
 		<card>
 			<name>CU21 Relentless Crabs</name>
-			<text>When this creature enters, target player mills a card. If it&apos;s a card named Relentless Crabs, repeat this process.
-Exile two cards from your graveyard: Untap this creature.
+			<text>When this creature enters, choose one —
+• Search your library for three cards named Relentless Crabs, put them into your graveyard, then shuffle.
+• Mill two cards.
+{Q}: Exile four target cards from your graveyard.
 A deck may have any number of cards named Relentless Crabs.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/72.png" num="81">SVE</set>
 			<prop>
@@ -20921,7 +21215,7 @@ A deck may have any number of cards named Relentless Ravens.</text>
 			<text>Elsewhere 3
 Your starting elsewhere can only have one card named Leycore of Remains.
 As long as this card is in your elsewhere, and each creature card in your starting deck had {B} in its cost and had an even mana value, you may treat the bracketed text as if this card was on the battlefield.
-[[b]If you would draw a card, you may instead conjure two Corpse conjurations into your hand.[/b]]</text>
+[[b]Whenever you draw a card, conjure a Corpse conjuration into your graveyard.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/119.png" num="142">SVE</set>
 			<prop>
 				<layout>normal</layout>

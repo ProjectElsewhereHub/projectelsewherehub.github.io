@@ -6,7 +6,7 @@
 				<name>PLVBD</name>
 				<longname>Preludes: The Village Before the Dream</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -193,7 +193,7 @@ III — You gain 5 life.</text>
 			<name>UM02 Legend of the Lunarkin</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I, II — Draw a card.
-III — Sacrifice a permanent.
+III — Sacrifice another permanent.
 ---
 Moonflow 2 (You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/PLVBD-files/img/10.png" num="46">PLVBD</set>

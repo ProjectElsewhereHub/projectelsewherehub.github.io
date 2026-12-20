@@ -1,4 +1,28 @@
-﻿VERSION 17 CHANGELOG
+﻿VERSION 18 CHANGELOG
+====================
+
+
+
+CU21 Relentless Crabs
+rules_text: When this creature enters, target player mills a card. If it's a card named Relentless Crabs, repeat this process.
+Exile two cards from your graveyard: Untap this creature.
+A deck may have any number of cards named Relentless Crabs. => When this creature enters, choose one —
+• Search your library for three cards named Relentless Crabs, put them into your graveyard, then shuffle.
+• Mill two cards.
+{Q}: Exile four target cards from your graveyard.
+A deck may have any number of cards named Relentless Crabs.
+
+RB08 Leycore of Remains
+rules_text: Elsewhere 3
+Your starting elsewhere can only have one card named Leycore of Remains.
+As long as this card is in your elsewhere, and each creature card in your starting deck had {B} in its cost and had an even mana value, you may treat the bracketed text as if this card was on the battlefield.
+[[b]If you would draw a card, you may instead conjure two Corpse conjurations into your hand.[/b]] => Elsewhere 3
+Your starting elsewhere can only have one card named Leycore of Remains.
+As long as this card is in your elsewhere, and each creature card in your starting deck had {B} in its cost and had an even mana value, you may treat the bracketed text as if this card was on the battlefield.
+[[b]Whenever you draw a card, conjure a Corpse conjuration into your graveyard.[/b]]
+
+
+VERSION 17 CHANGELOG
 ====================
 
 

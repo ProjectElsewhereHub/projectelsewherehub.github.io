@@ -1,4 +1,30 @@
-﻿VERSION 5 CHANGELOG
+﻿VERSION 6 CHANGELOG
+====================
+
+
+
+UM02 Legend of the Lunarkin
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a permanent.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice another permanent.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice a permanent.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i] => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I, II — Draw a card.
+III — Sacrifice another permanent.
+---
+Moonflow 2 [i](You may play this card from your graveyard by exiling four noncreature cards from your graveyard in addition to its other costs. It enters with a finality counter.)[/i]
+
+
+VERSION 5 CHANGELOG
 ====================
 
 

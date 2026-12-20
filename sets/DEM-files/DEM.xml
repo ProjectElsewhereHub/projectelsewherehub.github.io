@@ -6,7 +6,7 @@
 				<name>DEM</name>
 				<longname>Deus Ex Memoriam</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -149,7 +149,7 @@ As long as this creature is invested by a God-Shard, whenever it deals combat da
 		<card>
 			<name>UM10 Exertion Seeker</name>
 			<text>Whenever a creature you control becomes tapped, choose one —
-• Surveil 1. (To surveil 1, look at the top card of your library. You may put it into your graveyard.)
+• Surveil 1.
 • You gain 1 life.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/DEM-files/img/8.png" num="208">DEM</set>
 			<prop>
@@ -2330,7 +2330,7 @@ This land enters tapped. When it enters, create a Prayer token. (It&apos;s an en
 		</card>
 		<card>
 			<name>CG10 Seek Solutions</name>
-			<text>Surveil 3, then reveal the top card of your library. If its a creature or land card, put it into your hand. (To surveil 3, look at the top three cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
+			<text>Surveil 3, then reveal the top card of your library. If its a creature or land card, put it into your hand.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/DEM-files/img/130.png" num="163">DEM</set>
 			<prop>
 				<layout>normal</layout>
@@ -3047,7 +3047,7 @@ Draw a card.</text>
 		<card>
 			<name>UU08 Negative Countermagic</name>
 			<text>This spell costs {1}{U} less to cast if it targets a nonpermanent spell.
-Counter target spell. Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+Counter target spell. Surveil 1.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/DEM-files/img/171.png" num="83">DEM</set>
 			<prop>
 				<layout>normal</layout>
@@ -3916,7 +3916,7 @@ This card can&apos;t start in your deck.</text>
 		<card>
 			<name>RB04 Lightform of Domination</name>
 			<text>(This spell gains effects based on the sources and colors of mana spent to cast it.)
-{U} — Surveil X. (Look at the top X cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
+{U} — Surveil X.
 {R} — Each player discards X cards, then draws X cards.
 {G}{W} — Return a permanent card with mana value 5 or less from your graveyard to the battlefield.</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/DEM-files/img/220.png" num="104">DEM</set>

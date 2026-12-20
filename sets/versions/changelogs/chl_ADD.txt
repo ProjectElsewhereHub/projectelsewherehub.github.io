@@ -1,4 +1,22 @@
-﻿VERSION 27 CHANGELOG
+﻿VERSION 28 CHANGELOG
+====================
+
+
+
+CU04 Brickfolk Surveyor
+rules_text: Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, surveil 1.[/b]] [i](To surveil 1, look at the top card of your library. You may put it into your graveyard.)[/i] => Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+Foundation [i](When this enters, if you don't control a Building, create a Building artifact token with “{T}: Mill a card.”. Buildings you control have all abilities in square brackets on this card.)[/i]
+[[b]Whenever this permanent becomes tapped, surveil 1.[/b]]
+
+CG11 Whom to Pray
+rules_text: Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+You gain 2 life. Surveil 2. [i](Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i] => Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]
+You gain 2 life. Surveil 2.
+
+
+VERSION 27 CHANGELOG
 ====================
 
 

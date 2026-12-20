@@ -6,7 +6,7 @@
 				<name>SVE</name>
 				<longname>Solvatim Envisioned</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-12</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -1258,8 +1258,10 @@ Draw a card.</text>
 		</card>
 		<card>
 			<name>CU21 Relentless Crabs</name>
-			<text>When this creature enters, target player mills a card. If it&apos;s a card named Relentless Crabs, repeat this process.
-Exile two cards from your graveyard: Untap this creature.
+			<text>When this creature enters, choose one —
+• Search your library for three cards named Relentless Crabs, put them into your graveyard, then shuffle.
+• Mill two cards.
+{Q}: Exile four target cards from your graveyard.
 A deck may have any number of cards named Relentless Crabs.</text>
 			<set rarity="common" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/72.png" num="81">SVE</set>
 			<prop>
@@ -2088,7 +2090,7 @@ A deck may have any number of cards named Relentless Ravens.</text>
 			<text>Elsewhere 3
 Your starting elsewhere can only have one card named Leycore of Remains.
 As long as this card is in your elsewhere, and each creature card in your starting deck had {B} in its cost and had an even mana value, you may treat the bracketed text as if this card was on the battlefield.
-[[b]If you would draw a card, you may instead conjure two Corpse conjurations into your hand.[/b]]</text>
+[[b]Whenever you draw a card, conjure a Corpse conjuration into your graveyard.[/b]]</text>
 			<set rarity="rare" picurl="https://projectelsewherehub.github.io/sets/SVE-files/img/119.png" num="142">SVE</set>
 			<prop>
 				<layout>normal</layout>

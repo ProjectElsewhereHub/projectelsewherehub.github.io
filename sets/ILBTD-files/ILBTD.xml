@@ -6,7 +6,7 @@
 				<name>ILBTD</name>
 				<longname>Interludes: Between Two Dreams</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-16</releasedate>
+				<releasedate>2026-12-20</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -192,7 +192,7 @@ Cycling {3} ({3}, Discard this card: Draw a card.)</text>
 			<name>UZ01 Crumbling Void</name>
 			<text>Devoid (This card has no color.)
 Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)
-[[b]Whenever this creature becomes tapped, put a -1/-1 counter on it at end of phase. Then if it has more -1/-1 counters on it than its mana value, sacrifice it.[/b]]</text>
+[[b]Whenever this creature becomes tapped, put a stun counter on it.[/b]]</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/10.png" num="46">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -202,7 +202,7 @@ Foundation (When this enters, if you don&apos;t control a Building, create a Bui
 				<manacost>C/WC/U</manacost>
 				<cmc>2</cmc>
 				<coloridentity>WU</coloridentity>
-				<pt>2/3</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -278,7 +278,7 @@ Formidable — At the beginning of your end step, if creatures you control have 
 		<card>
 			<name>MC01 The New Dreamfated</name>
 			<text>If this creature&apos;s power is negative, it assigns combat damage as though his power were positive.
-Whenever this creature attacks, put a -1/-1 counter on it.
+Whenever this creature attacks or blocks, put a -1/-1 counter on it.
 When this creature dies, if its toughness was 0, draw two cards.</text>
 			<set rarity="mythic" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/15.png" num="3">ILBTD</set>
 			<prop>
@@ -288,7 +288,7 @@ When this creature dies, if its toughness was 0, draw two cards.</text>
 				<maintype>Creature</maintype>
 				<manacost>2</manacost>
 				<cmc>2</cmc>
-				<pt>0/7</pt>
+				<pt>0/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -481,7 +481,7 @@ When this creature enters, destroy up to one target artifact or enchantment.</te
 		<card>
 			<name>UM01 Ideal of the Triblades</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I — Each player sacrifices a permanent and discards a card.
+I — Each player sacrifices a nonland permanent and discards a card.
 II — Descend 4 — If there are four or more permanent cards in your graveyard, you gain 4 life and each opponent loses 4 life.
 III — Descend 8 — If there are eight or more permanent cards in your graveyard, you gain 4 life and each opponent loses 4 life.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/27.png" num="41">ILBTD</set>
@@ -540,9 +540,9 @@ Moonflow (You may play this card from your graveyard by exiling four noncreature
 		<card>
 			<name>UM04 Ideal of the Radiites</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I — You gain 3 life.
-You may discard a card. If you do, draw a card.
-II, III — This enchantment becomes a creature with size 2/3 until end of turn.
+I — You may discard a card. If you do, draw a card.
+II — This enchantment becomes a creature with size 2/3 until end of turn.
+III — You gain 3 life.
 ---
 Sunfire — Creatures you control get +1/+1 until end of turn. (Exile a creature card from your graveyard as a sorcery once per turn or attack with this to trigger the sunfire ability.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/30.png" num="44">ILBTD</set>
@@ -561,7 +561,8 @@ Sunfire — Creatures you control get +1/+1 until end of turn. (Exile a creature
 		<card>
 			<name>UM05 Ideal of the Brickfolk</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I, II, III — This permanent gains &quot;[[b]Whenever this permanent becomes tapped, add {C}.[/b]]&quot;
+I, II — This permanent gains &quot;[[b]Whenever this permanent becomes tapped, add {C}.[/b]]&quot;
+III — Draw a card.
 ---
 Foundation (When this enters, if you don&apos;t control a Building, create a Building artifact token with &quot;{T}: Mill a card.&quot;. Buildings you control have all abilities in square brackets on this card.)</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/31.png" num="45">ILBTD</set>
@@ -813,8 +814,8 @@ Sacrifice a land: This enchantment deals 1 damage to target player.</text>
 		<card>
 			<name>UR01 Redream Independency</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Ritual — three differently named cards with at least one non-black color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-black color this game.)
-Whenever you cast your first spell each turn, add {C}{C}.</text>
+Ritual — three differently named cards with at least one non-red color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-red color this game.)
+Whenever you cast your first spell each turn, add {C}.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/46.png" num="29">ILBTD</set>
 			<prop>
 				<layout>normal</layout>
@@ -831,7 +832,7 @@ Whenever you cast your first spell each turn, add {C}{C}.</text>
 		<card>
 			<name>UG01 Redream Legacy</name>
 			<text>Elsewhere 1 (This card can start in your elsewhere. An elsewhere&apos;s starting value can&apos;t exceed 10.)
-Ritual — three differently named cards with at least one non-black color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-black color this game.)
+Ritual — three differently named cards with at least one non-green color (You may cast this card from your elsewhere as long as you&apos;ve played three differently named cards with at least one non-green color this game.)
 At the beginning of your upkeep, return target land card from your graveyard to your hand.</text>
 			<set rarity="uncommon" picurl="https://projectelsewherehub.github.io/sets/ILBTD-files/img/47.png" num="34">ILBTD</set>
 			<prop>

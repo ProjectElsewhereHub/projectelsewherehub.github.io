@@ -4938,7 +4938,7 @@
             "number": 49,
             "color_identity": "U",
             "cost": "{2}{U}",
-            "rules_text": "Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]\nFoundation [i](When this enters, if you don't control a Building, create a Building artifact token with \u201c{T}: Mill a card.\u201d. Buildings you control have all abilities in square brackets on this card.)[/i]\n[[b]Whenever this permanent becomes tapped, surveil 1.[/b]] [i](To surveil 1, look at the top card of your library. You may put it into your graveyard.)[/i]",
+            "rules_text": "Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]\nFoundation [i](When this enters, if you don't control a Building, create a Building artifact token with \u201c{T}: Mill a card.\u201d. Buildings you control have all abilities in square brackets on this card.)[/i]\n[[b]Whenever this permanent becomes tapped, surveil 1.[/b]]",
             "flavor_text": "[i][/i]",
             "pt": "2/2",
             "special_text": "",
@@ -5268,7 +5268,7 @@
             "number": 164,
             "color_identity": "G",
             "cost": "{G}",
-            "rules_text": "Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]\nYou gain 2 life. Surveil 2. [i](Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i]",
+            "rules_text": "Whimsybound [i](You're whimsical if the last non-bound spell you've cast was mana value 3 or less. This is bound in all zones.)[/i]\nYou gain 2 life. Surveil 2.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -6020,5 +6020,5 @@
             "notes": "\n"
         }
     ],
-    "version": 27
+    "version": 28
 }

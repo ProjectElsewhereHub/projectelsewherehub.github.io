@@ -1,0 +1,198 @@
+﻿[
+    {
+        "card_name": "RW01 Force of Erasure",
+        "number": 1,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "0"
+    },
+    {
+        "card_name": "RU01 Force of Control",
+        "number": 2,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "RB01 Force of Power",
+        "number": 3,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "RR01 Force of Greed",
+        "number": 4,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "4"
+    },
+    {
+        "card_name": "RG01 Force of Desolation",
+        "number": 5,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "1"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->gold",
+    {
+        "card_name": "RM01 Arriving Frost",
+        "number": 6,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "6"
+    },
+    {
+        "card_name": "RM02 Arriving Darkness",
+        "number": 7,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "8"
+    },
+    {
+        "card_name": "RM03 Arriving Blood",
+        "number": 8,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "RM04 Arriving Fire",
+        "number": 9,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "12"
+    },
+    {
+        "card_name": "RM05 Arriving Light",
+        "number": 10,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "RM06 Arriving Bone",
+        "number": 11,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "RM07 Arriving Thunder",
+        "number": 12,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "RM08 Arriving Death",
+        "number": 13,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "RM09 Arriving Light",
+        "number": 14,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "13"
+    },
+    {
+        "card_name": "RM10 Arriving Light",
+        "number": 15,
+        "shape": "normal",
+        "set": "EHC",
+        "rotated": false,
+        "position": "15"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->token",
+    {
+        "card_name": "Treasure token",
+        "number": 1,
+        "shape": "token",
+        "set": "EHC",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    }
+]

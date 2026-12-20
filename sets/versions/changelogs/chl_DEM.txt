@@ -1,4 +1,41 @@
-﻿VERSION 22 CHANGELOG
+﻿VERSION 23 CHANGELOG
+====================
+
+
+
+UM10 Exertion Seeker
+rules_text: Whenever a creature you control becomes tapped, choose one —
+• Surveil 1. [i](To surveil 1, look at the top card of your library. You may put it into your graveyard.)[/i]
+• You gain 1 life. => Whenever a creature you control becomes tapped, choose one —
+• Surveil 1.
+• You gain 1 life.
+
+CG10 Seek Solutions
+rules_text: Surveil 3, then reveal the top card of your library. If its a creature or land card, put it into your hand. [i](To surveil 3, look at the top three cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i] => Surveil 3, then reveal the top card of your library. If its a creature or land card, put it into your hand.
+
+UU08 Negative Countermagic
+rules_text: This spell costs {1}{U} less to cast if it targets a nonpermanent spell.
+Counter target spell. Surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i] => This spell costs {1}{U} less to cast if it targets a nonpermanent spell.
+Counter target spell. Surveil 1.
+
+RB04 Lightform of Domination
+rules_text: [i](This spell gains effects based on the sources and colors of mana spent to cast it.)[/i]
+{U} — Surveil X. [i](Look at the top X cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i]
+{R} — Each player discards X cards, then draws X cards.
+{G}{W} — Return a permanent card with mana value 5 or less from your graveyard to the battlefield. => [i](This spell gains effects based on the sources and colors of mana spent to cast it.)[/i]
+{U} — Surveil X.
+{R} — Each player discards X cards, then draws X cards.
+{G}{W} — Return a permanent card with mana value 5 or less from your graveyard to the battlefield.
+special_text: [i](This spell gains effects based on the sources and colors of mana spent to cast it.)[/i]
+{U} — Surveil X. [i](Look at the top X cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i]
+{R} — Each player discards X cards, then draws X cards.
+{G}{W} — Return a permanent card with mana value 5 or less from your graveyard to the battlefield. => [i](This spell gains effects based on the sources and colors of mana spent to cast it.)[/i]
+{U} — Surveil X.
+{R} — Each player discards X cards, then draws X cards.
+{G}{W} — Return a permanent card with mana value 5 or less from your graveyard to the battlefield.
+
+
+VERSION 22 CHANGELOG
 ====================
 
 No changes.

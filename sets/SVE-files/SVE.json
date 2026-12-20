@@ -1527,7 +1527,7 @@
             "number": 81,
             "color_identity": "U",
             "cost": "{U}",
-            "rules_text": "When this creature enters, target player mills a card. If it's a card named Relentless Crabs, repeat this process.\nExile two cards from your graveyard: Untap this creature.\nA deck may have any number of cards named Relentless Crabs.",
+            "rules_text": "When this creature enters, choose one \u2014\n\u2022 Search your library for three cards named Relentless Crabs, put them into your graveyard, then shuffle.\n\u2022 Mill two cards.\n{Q}: Exile four target cards from your graveyard.\nA deck may have any number of cards named Relentless Crabs.",
             "flavor_text": "[i][/i]",
             "pt": "0/2",
             "special_text": "",
@@ -2514,7 +2514,7 @@
             "number": 142,
             "color_identity": "B",
             "cost": "{2}{B}",
-            "rules_text": "Elsewhere 3\nYour starting elsewhere can only have one card named Leycore of Remains.\nAs long as this card is in your elsewhere, and each creature card in your starting deck had {B} in its cost and had an even mana value, you may treat the bracketed text as if this card was on the battlefield.\n[[b]If you would draw a card, you may instead conjure two Corpse conjurations into your hand.[/b]]",
+            "rules_text": "Elsewhere 3\nYour starting elsewhere can only have one card named Leycore of Remains.\nAs long as this card is in your elsewhere, and each creature card in your starting deck had {B} in its cost and had an even mana value, you may treat the bracketed text as if this card was on the battlefield.\n[[b]Whenever you draw a card, conjure a Corpse conjuration into your graveyard.[/b]]",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -7130,5 +7130,5 @@
             "notes": "!oddityslot"
         }
     ],
-    "version": 17
+    "version": 18
 }
