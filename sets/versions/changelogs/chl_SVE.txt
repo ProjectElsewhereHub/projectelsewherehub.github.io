@@ -1,4 +1,26 @@
-﻿VERSION 18 CHANGELOG
+﻿VERSION 19 CHANGELOG
+====================
+
+
+
+RW08 Leycore of Minutia
+rules_text: Elsewhere 3
+Your starting elsewhere can only have one card named Leycore of Minutia.
+As long as this card is in your elsewhere and each creature card in your starting deck had {W} in its cost and had a mana value of 3 or less, you may treat the bracketed text as if this card was on the battlefield.
+[[b]White spells you cast cost {1} less to cast.[/b]] => Elsewhere 3
+Your starting elsewhere can only have one card named Leycore of Minutia.
+As long as this card is in your elsewhere and each creature card in your starting deck had {W} in its cost and had a mana value of 3 or less, you may treat the bracketed text as if this card was on the battlefield.
+[[b]Creatures you control get +1/+1.[/b]]
+
+RB02 Mindsharer Magus
+rules_text: Flash
+When this creature enters, you control target player during your choice of their next untap, upkeep, draw, or end step.
+You share the effects of phases of opponents you control. [i](This doesn't stack your own phases.)[/i] => Flash
+You share the effects of phases of opponents you control. [i](This doesn't stack your own phases.)[/i]
+{B}, {T}, Sacrifice this creature: You control target player during your choice of their next untap, upkeep, draw, or end step.
+
+
+VERSION 18 CHANGELOG
 ====================
 
 

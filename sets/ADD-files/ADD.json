@@ -2,7 +2,7 @@
     "name": "A Dream of Darkness",
     "formats": "",
     "image_type": "png",
-    "draft_structure": "play booster",
+    "draft_structure": "none",
     "unpreviewed": "card back",
     "image_name": "position",
     "v_mana": "",
@@ -1715,10 +1715,10 @@
             "type": "Creature \u2014 Human Rogue",
             "number": 97,
             "color_identity": "B",
-            "cost": "{1}{B}",
-            "rules_text": "Flash\nWhen this creature enters, transform target permanent or spell. It can't transform again this turn. You lose life equal to its new mana value. [i](It will be able to transform again if it changes zones.)[/i]",
+            "cost": "{2}{B}",
+            "rules_text": "Flash\nWhen this creature enters, transform target permanent or spell. It can't transform again this turn. You lose life equal to twice its new mana value. [i](It will be able to transform again if it changes zones.)[/i]",
             "flavor_text": "[i][/i]",
-            "pt": "2/1",
+            "pt": "3/1",
             "special_text": "",
             "shape": "normal",
             "set": "ADD",
@@ -6020,5 +6020,5 @@
             "notes": "\n"
         }
     ],
-    "version": 28
+    "version": 29
 }

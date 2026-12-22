@@ -2,7 +2,7 @@
     "name": "Deus Ex Memoriam",
     "formats": "",
     "image_type": "png",
-    "draft_structure": "play booster",
+    "draft_structure": "none",
     "unpreviewed": "card back",
     "image_name": "position",
     "v_mana": "",
@@ -5264,10 +5264,10 @@
             "type": "Legendary Creature \u2014 Human Cleric",
             "number": 34,
             "color_identity": "W",
-            "cost": "{W}",
+            "cost": "{1}{W}",
             "rules_text": "God-Shard spells you cast cost one mana of any type less to cast.",
             "flavor_text": "[i][/i]",
-            "pt": "1/1",
+            "pt": "2/2",
             "special_text": "",
             "shape": "normal",
             "set": "DEM",
@@ -5489,5 +5489,5 @@
             "notes": ""
         }
     ],
-    "version": 23
+    "version": 24
 }

@@ -6,7 +6,7 @@
 				<name>DEM</name>
 				<longname>Deus Ex Memoriam</longname>
 				<settype>Custom</settype>
-				<releasedate>2026-12-20</releasedate>
+				<releasedate>2026-12-22</releasedate>
 			</set>
 	</sets>
 	<cards>
@@ -4445,11 +4445,11 @@ When this creature enters, exile target card from an elsewhere.</text>
 				<side>front</side>
 				<type>Legendary Creature — Human Cleric</type>
 				<maintype>Creature</maintype>
-				<manacost>W</manacost>
-				<cmc>1</cmc>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>1/1</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>

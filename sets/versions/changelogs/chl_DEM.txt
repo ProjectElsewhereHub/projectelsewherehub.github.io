@@ -1,4 +1,14 @@
-﻿VERSION 23 CHANGELOG
+﻿VERSION 24 CHANGELOG
+====================
+
+
+
+MW01 Reirbor the Penitent
+cost: {W} => {1}{W}
+pt: 1/1 => 2/2
+
+
+VERSION 23 CHANGELOG
 ====================
 
 
